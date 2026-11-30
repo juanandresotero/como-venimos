@@ -791,5 +791,37 @@
   "internal_id": "940041154-228",
   "tipo": "cambio_estado",
   "titulo": "Venta casa de dos dormitorios en Peñarol con patio"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "desenlace_propuesto": "caida",
+   "estado_al_desaparecer": "publicada",
+   "moneda": "USD",
+   "precio": 490000.0
+  },
+  "direccion": "Gutenberg 6100",
+  "entity_id": "2c76d23c-2d94-4cd4-8120-d052679e1608",
+  "fecha": "2026-11-30",
+  "id": "2026-11-30|2c76d23c-2d94-4cd4-8120-d052679e1608|baja",
+  "internal_id": "940041154-198",
+  "tipo": "baja",
+  "titulo": "Venta gran casa en colon 5 dorm. con gran terreno"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "desenlace_propuesto": "caida",
+   "estado_al_desaparecer": "publicada",
+   "moneda": "USD",
+   "precio": 490000.0
+  },
+  "direccion": "Gutenberg 6100",
+  "entity_id": "c9f554b2-5290-4e2f-9b88-fdac4cbd67d7",
+  "fecha": "2026-11-30",
+  "id": "2026-11-30|c9f554b2-5290-4e2f-9b88-fdac4cbd67d7|baja",
+  "internal_id": "940041154-197",
+  "tipo": "baja",
+  "titulo": "Venta gran casa en colon 5 dorm. con gran terreno"
  }
 ]
