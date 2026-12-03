@@ -259,12 +259,6 @@
    "slug": "andres-tilve"
   },
   {
-   "id": "e0a4b871-f0b9-4ba4-aeb8-45db0cd5108d",
-   "nombre": "Anna Quijano",
-   "oficina_id": "d342d53d-cf32-4ee7-b422-d965e3c860c9",
-   "slug": "anna-quijano"
-  },
-  {
    "id": "c0c00fa0-69ff-456d-bdfe-d7f96a9d418f",
    "nombre": "Antonella Güida",
    "oficina_id": "898da160-d625-427f-99f8-23612b7dbe42",
@@ -2221,7 +2215,7 @@
    "slug": "alvaro-fernandez-del-campo"
   }
  ],
- "bajada_el": "2026-11-30",
+ "bajada_el": "2026-12-03",
  "oficinas": [
   {
    "direccion": "18 de Julio 320, Florida, Depto. De Florida, Uruguay",
