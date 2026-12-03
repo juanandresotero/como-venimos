@@ -297,6 +297,15 @@
    "ipc": 1.0487,
    "ura": null,
    "verificado": false
+  },
+  "2026-12": {
+   "avisos": [
+    "falta el coeficiente"
+   ],
+   "coeficiente": null,
+   "ipc": 1.0504,
+   "ura": null,
+   "verificado": false
   }
  }
 }

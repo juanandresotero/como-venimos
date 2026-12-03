@@ -823,5 +823,35 @@
   "internal_id": "940041154-197",
   "tipo": "baja",
   "titulo": "Venta gran casa en colon 5 dorm. con gran terreno"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "estado": "publicada",
+   "moneda": "USD",
+   "precio": 60000.0
+  },
+  "direccion": "Ovidio Fernández Rios 3900",
+  "entity_id": "d5bca2d1-8ad6-434e-bb7e-ab50a3b61d1c",
+  "fecha": "2026-12-03",
+  "id": "2026-12-03|d5bca2d1-8ad6-434e-bb7e-ab50a3b61d1c|alta",
+  "internal_id": "940041154-235",
+  "tipo": "alta",
+  "titulo": "Venta 2 dormitorios apartamento punta de rieles"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "estado": "publicada",
+   "moneda": "UYU",
+   "precio": 21000.0
+  },
+  "direccion": "Ovidio Fernández Rios 3900",
+  "entity_id": "49742a10-5af5-43a0-b654-053e6bf30988",
+  "fecha": "2026-12-03",
+  "id": "2026-12-03|49742a10-5af5-43a0-b654-053e6bf30988|alta",
+  "internal_id": "940041154-234",
+  "tipo": "alta",
+  "titulo": "Alquiler 2 dormitorios apartamento punta de rieles"
  }
 ]
