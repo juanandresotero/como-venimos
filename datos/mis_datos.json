@@ -144,6 +144,11 @@
   },
   "d5bca2d1-8ad6-434e-bb7e-ab50a3b61d1c": {
    "origen_captacion": "Ref. Martin"
+  },
+  "986825da-d525-404a-be62-faf3d53a0ad9": {
+   "origen_captacion": "Ref. Remax",
+   "fecha_captacion_real": "2026-11-24",
+   "fecha_captacion_estimada": false
   }
  }
 }
