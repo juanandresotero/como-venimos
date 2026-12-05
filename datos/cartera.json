@@ -45,7 +45,7 @@
   "titulo": "Venta casa 3 dormitorios en casavalle con cochera",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-09-16",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "289eef8c-1a9c-4417-b483-8875104847ac": {
   "activa": false,
@@ -148,7 +148,7 @@
   "ambientes": 0,
   "banos": 4,
   "barrio": "Colon",
-  "desenlace_confirmado": null,
+  "desenlace_confirmado": "retirada",
   "desenlace_propuesto": "caida",
   "direccion": "Gutenberg 6100",
   "dormitorios": 0,
@@ -237,7 +237,7 @@
   "titulo": "Venta apartamento 2 dormitorios en el Prado",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-10-19",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "38987f80-3eb7-4653-93df-da695a27575b": {
   "activa": false,
@@ -333,7 +333,7 @@
   "titulo": "Venta Apartamento en Malvin Norte de 2 dormitorios",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "49742a10-5af5-43a0-b654-053e6bf30988": {
   "activa": true,
@@ -347,7 +347,7 @@
   "entity_id": "49742a10-5af5-43a0-b654-053e6bf30988",
   "estado": "publicada",
   "estado_al_desaparecer": null,
-  "fecha_captacion_estimada": true,
+  "fecha_captacion_estimada": false,
   "fecha_captacion_real": "2026-12-03",
   "fecha_desaparicion": null,
   "fecha_negociacion": null,
@@ -373,7 +373,7 @@
   "moneda_gastos": "UYU",
   "notas": "",
   "operacion": "alquiler",
-  "origen_captacion": null,
+  "origen_captacion": "Ref. Martin",
   "posible_duplicado_de": null,
   "precio": 21000.0,
   "slug": "alquiler-2-dormitorios-apartamento-punta-de-rieles",
@@ -381,7 +381,7 @@
   "titulo": "Alquiler 2 dormitorios apartamento punta de rieles",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-03",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "5cc5a0b6-bbe0-4e8e-b3c9-6581bc5759e6": {
   "activa": false,
@@ -525,7 +525,7 @@
   "titulo": "Venta casa de dos dormitorios en Peñarol con patio",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-12",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "90a7d087-db00-480d-a242-cb6a8aec667e": {
   "activa": true,
@@ -573,7 +573,7 @@
   "titulo": "Se vende casa 4 dormitorios con parrillero Colon",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-12",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "986825da-d525-404a-be62-faf3d53a0ad9": {
   "activa": true,
@@ -587,7 +587,7 @@
   "entity_id": "986825da-d525-404a-be62-faf3d53a0ad9",
   "estado": "publicada",
   "estado_al_desaparecer": null,
-  "fecha_captacion_estimada": true,
+  "fecha_captacion_estimada": false,
   "fecha_captacion_real": "2026-11-24",
   "fecha_desaparicion": null,
   "fecha_negociacion": null,
@@ -613,7 +613,7 @@
   "moneda_gastos": "UYU",
   "notas": "",
   "operacion": "venta",
-  "origen_captacion": null,
+  "origen_captacion": "Ref. Remax",
   "posible_duplicado_de": null,
   "precio": 185000.0,
   "slug": "venta-2-casas-en-mismo-padron-en-colon",
@@ -621,7 +621,7 @@
   "titulo": "venta 2 casas en mismo padron en colon",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-24",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "99be19a0-068d-4258-8719-3bac251cee0e": {
   "activa": false,
@@ -818,7 +818,7 @@
   "titulo": "Alquiler apartamento 1 dormitorio y patio Sayago",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-18",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "b92c08fe-fc75-4014-8708-5bbe9f3118fe": {
   "activa": false,
@@ -914,7 +914,7 @@
   "titulo": "Venta terreno y gran Casa 4 dorm. Barros Blancos",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "c9e235a6-5bb0-47a6-b9aa-62b2283bb94a": {
   "activa": true,
@@ -962,14 +962,14 @@
   "titulo": "Venta Apartamento 2 dormitorios Cordon con jacuzzi",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "c9f554b2-5290-4e2f-9b88-fdac4cbd67d7": {
   "activa": false,
   "ambientes": 8,
   "banos": 4,
   "barrio": "Colon",
-  "desenlace_confirmado": null,
+  "desenlace_confirmado": "retirada",
   "desenlace_propuesto": "caida",
   "direccion": "Gutenberg 6100",
   "dormitorios": 5,
@@ -1058,7 +1058,7 @@
   "titulo": "Venta salón 3 dormitorios cochera paso de la arena",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "d5bca2d1-8ad6-434e-bb7e-ab50a3b61d1c": {
   "activa": true,
@@ -1098,7 +1098,7 @@
   "moneda_gastos": "UYU",
   "notas": "",
   "operacion": "venta",
-  "origen_captacion": null,
+  "origen_captacion": "Ref. Martin",
   "posible_duplicado_de": null,
   "precio": 60000.0,
   "slug": "venta-2-dormitorios-apartamento-punta-de-rieles",
@@ -1106,7 +1106,7 @@
   "titulo": "Venta 2 dormitorios apartamento punta de rieles",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-03",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "d8d7855f-b0bb-4122-bc7e-74c987f50396": {
   "activa": false,
@@ -1168,7 +1168,7 @@
   "entity_id": "e6af7746-675f-486a-9af9-54964e631f81",
   "estado": "publicada",
   "estado_al_desaparecer": null,
-  "fecha_captacion_estimada": true,
+  "fecha_captacion_estimada": false,
   "fecha_captacion_real": "2026-11-20",
   "fecha_desaparicion": null,
   "fecha_negociacion": null,
@@ -1194,7 +1194,7 @@
   "moneda_gastos": "UYU",
   "notas": "",
   "operacion": "alquiler",
-  "origen_captacion": null,
+  "origen_captacion": "Ref. Martin",
   "posible_duplicado_de": null,
   "precio": 28500.0,
   "slug": "alquiler-local-comercial-en-sayago-1",
@@ -1202,7 +1202,7 @@
   "titulo": "Alquiler Local Comercial en Sayago",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-20",
-  "visto_ultima_vez": "2026-12-04"
+  "visto_ultima_vez": "2026-12-05"
  },
  "ef3b2daf-c46d-4f0b-901b-2686f89b915e": {
   "activa": false,
