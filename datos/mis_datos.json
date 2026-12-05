@@ -25,7 +25,8 @@
   "2026-10-26|b92c08fe-fc75-4014-8708-5bbe9f3118fe|baja",
   "2026-10-20|b92c08fe-fc75-4014-8708-5bbe9f3118fe|alta",
   "2026-10-30|f123f605-dc13-4aaa-ad8a-94ad44a11db6|baja",
-  "2026-11-30|2c76d23c-2d94-4cd4-8120-d052679e1608|baja"
+  "2026-11-30|2c76d23c-2d94-4cd4-8120-d052679e1608|baja",
+  "2026-11-30|c9f554b2-5290-4e2f-9b88-fdac4cbd67d7|baja"
  ],
  "cartera": {
   "45e27b03-b19a-4654-a163-4d0bf3307fac": {
@@ -67,7 +68,8 @@
   "c9f554b2-5290-4e2f-9b88-fdac4cbd67d7": {
    "origen_captacion": "Redes sociales Campaña",
    "fecha_captacion_real": "2026-01-30",
-   "fecha_captacion_estimada": false
+   "fecha_captacion_estimada": false,
+   "desenlace_confirmado": "retirada"
   },
   "f123f605-dc13-4aaa-ad8a-94ad44a11db6": {
    "origen_captacion": "Ref. Martin",
