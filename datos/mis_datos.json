@@ -149,6 +149,11 @@
    "origen_captacion": "Ref. Remax",
    "fecha_captacion_real": "2026-11-24",
    "fecha_captacion_estimada": false
+  },
+  "e6af7746-675f-486a-9af9-54964e631f81": {
+   "origen_captacion": "Ref. Martin",
+   "fecha_captacion_real": "2026-11-20",
+   "fecha_captacion_estimada": false
   }
  }
 }
