@@ -867,5 +867,35 @@
   "internal_id": "940041154-216",
   "tipo": "cambio_estado",
   "titulo": "Venta Apartamento en Malvin Norte de 2 dormitorios"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "ahora": 65000.0,
+   "antes": 60000.0,
+   "moneda": "USD"
+  },
+  "direccion": "Ovidio Fernández Rios 3900",
+  "entity_id": "d5bca2d1-8ad6-434e-bb7e-ab50a3b61d1c",
+  "fecha": "2026-12-07",
+  "id": "2026-12-07|d5bca2d1-8ad6-434e-bb7e-ab50a3b61d1c|cambio_precio",
+  "internal_id": "940041154-235",
+  "tipo": "cambio_precio",
+  "titulo": "Venta 2 dormitorios apartamento punta de rieles"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "ahora": 90000.0,
+   "antes": 100000.0,
+   "moneda": "USD"
+  },
+  "direccion": "Camino Francisco Lecocq 1500",
+  "entity_id": "90a7d087-db00-480d-a242-cb6a8aec667e",
+  "fecha": "2026-12-07",
+  "id": "2026-12-07|90a7d087-db00-480d-a242-cb6a8aec667e|cambio_precio",
+  "internal_id": "940041154-229",
+  "tipo": "cambio_precio",
+  "titulo": "Se vende casa 4 dormitorios con parrillero Colon"
  }
 ]

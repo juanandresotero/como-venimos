@@ -551,6 +551,11 @@
     "fecha": "2026-11-12",
     "moneda": "USD",
     "precio": 100000.0
+   },
+   {
+    "fecha": "2026-12-07",
+    "moneda": "USD",
+    "precio": 90000.0
    }
   ],
   "internal_id": "940041154-229",
@@ -567,7 +572,7 @@
   "operacion": "venta",
   "origen_captacion": "Ref. Remax",
   "posible_duplicado_de": null,
-  "precio": 100000.0,
+  "precio": 90000.0,
   "slug": "se-vende-casa-4-dormitorios-con-parrillero-colon",
   "tipo": "casa",
   "titulo": "Se vende casa 4 dormitorios con parrillero Colon",
@@ -1084,6 +1089,11 @@
     "fecha": "2026-12-03",
     "moneda": "USD",
     "precio": 60000.0
+   },
+   {
+    "fecha": "2026-12-07",
+    "moneda": "USD",
+    "precio": 65000.0
    }
   ],
   "internal_id": "940041154-235",
@@ -1100,7 +1110,7 @@
   "operacion": "venta",
   "origen_captacion": "Ref. Martin",
   "posible_duplicado_de": null,
-  "precio": 60000.0,
+  "precio": 65000.0,
   "slug": "venta-2-dormitorios-apartamento-punta-de-rieles",
   "tipo": "departamento_estandar",
   "titulo": "Venta 2 dormitorios apartamento punta de rieles",

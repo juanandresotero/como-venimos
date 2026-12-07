@@ -102,9 +102,9 @@
   },
   "2020-12": {
    "avisos": [
-    "el coeficiente publicado (1.0409) no coincide con la cuenta del articulo 15 (1.0773)"
+    "el coeficiente publicado (1.0504) no coincide con la cuenta del articulo 15 (1.0773)"
    ],
-   "coeficiente": 1.0409,
+   "coeficiente": 1.0504,
    "ipc": null,
    "ura": 1.0773,
    "verificado": false
