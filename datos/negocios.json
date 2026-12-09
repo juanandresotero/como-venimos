@@ -3118,7 +3118,7 @@
   "agente_compra": "Juan Andrés Otero",
   "pct_comision_total": 0.06,
   "fecha_inicio": "2026-04-28",
-  "fecha_boleto": null,
+  "fecha_boleto": "2026-11-19",
   "fecha_fin": null,
   "entity_id_cartera": "c9e235a6-5bb0-47a6-b9aa-62b2283bb94a",
   "direccion": "Minas 1600",
@@ -3146,7 +3146,7 @@
    "nombre": "Mariela Suegra Pato",
    "telefono": "+598 99 155 336"
   },
-  "ficha_completa_momento": "en_negociacion",
+  "ficha_completa_momento": "reservada",
   "categoria_vigente": "RAP",
   "recalculado": true,
   "puntas_confirmadas": true,
@@ -3304,7 +3304,7 @@
   "pct_comision_total": 0.06,
   "fecha_inicio": "2025-01-30",
   "fecha_negociacion": "2026-08-17",
-  "fecha_boleto": null,
+  "fecha_boleto": "2026-12-09",
   "fecha_fin": null,
   "entity_id_cartera": "cab1949c-02eb-445f-989a-68c5f31523df",
   "direccion": "Camino Tomkinson 2200",
@@ -3321,8 +3321,13 @@
   "manual": true,
   "atajo": "venta",
   "nacio_solo": true,
-  "avisos": [],
-  "ficha_vigente": true,
+  "avisos": [
+   {
+    "tipo": "ficha_reabierta",
+    "detalle": "La propiedad pasó a reservada: hay datos nuevos para cargar."
+   }
+  ],
+  "ficha_vigente": false,
   "regimen_comision": "ref_martin",
   "base": 3120,
   "facturacion": 1560,
