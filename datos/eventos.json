@@ -897,5 +897,33 @@
   "internal_id": "940041154-229",
   "tipo": "cambio_precio",
   "titulo": "Se vende casa 4 dormitorios con parrillero Colon"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "ahora": "reservada",
+   "antes": "en_negociacion"
+  },
+  "direccion": "Minas 1600",
+  "entity_id": "c9e235a6-5bb0-47a6-b9aa-62b2283bb94a",
+  "fecha": "2026-12-09",
+  "id": "2026-12-09|c9e235a6-5bb0-47a6-b9aa-62b2283bb94a|cambio_estado",
+  "internal_id": "940041154-204",
+  "tipo": "cambio_estado",
+  "titulo": "Venta Apartamento 2 dormitorios Cordon con jacuzzi"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "ahora": "reservada",
+   "antes": "en_negociacion"
+  },
+  "direccion": "Camino Tomkinson 2200",
+  "entity_id": "cab1949c-02eb-445f-989a-68c5f31523df",
+  "fecha": "2026-12-09",
+  "id": "2026-12-09|cab1949c-02eb-445f-989a-68c5f31523df|cambio_estado",
+  "internal_id": "940041154-150",
+  "tipo": "cambio_estado",
+  "titulo": "Venta salón 3 dormitorios cochera paso de la arena"
  }
 ]
