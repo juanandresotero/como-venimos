@@ -925,5 +925,20 @@
   "internal_id": "940041154-150",
   "tipo": "cambio_estado",
   "titulo": "Venta salón 3 dormitorios cochera paso de la arena"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "estado": "publicada",
+   "moneda": "USD",
+   "precio": 83000.0
+  },
+  "direccion": "Colonia 0",
+  "entity_id": "9d604f41-0b5f-48be-a916-33a4380fb41e",
+  "fecha": "2026-12-09",
+  "id": "2026-12-09|9d604f41-0b5f-48be-a916-33a4380fb41e|alta",
+  "internal_id": "940041154-236",
+  "tipo": "alta",
+  "titulo": "Venta 3 casas en Pinar norte con cochera y piscina"
  }
 ]
