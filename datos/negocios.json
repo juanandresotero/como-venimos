@@ -3326,13 +3326,8 @@
   "manual": true,
   "atajo": "venta",
   "nacio_solo": true,
-  "avisos": [
-   {
-    "tipo": "ficha_reabierta",
-    "detalle": "La propiedad pasó a reservada: hay datos nuevos para cargar."
-   }
-  ],
-  "ficha_vigente": false,
+  "avisos": [],
+  "ficha_vigente": true,
   "regimen_comision": "ref_martin",
   "base": 3120,
   "facturacion": 1560,
@@ -3340,10 +3335,18 @@
   "categoria_vigente": "RAP",
   "recalculado": true,
   "fecha_fin_estimada": false,
-  "ficha_completa_momento": "en_negociacion",
+  "ficha_completa_momento": "reservada",
   "precio_publicado": 54000,
   "baja_sobre_publicado": 0.037,
-  "visto_bueno": true
+  "visto_bueno": true,
+  "cliente_vendedor": {
+   "nombre": "Elwin",
+   "telefono": "+59897010045"
+  },
+  "cliente_comprador": {
+   "nombre": "Carlos A Piriz Por Tomkingson",
+   "telefono": "+59898831471"
+  }
  },
  {
   "id": "manual-7",
