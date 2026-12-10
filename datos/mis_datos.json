@@ -159,6 +159,11 @@
    "origen_captacion": "Ref. Martin",
    "fecha_captacion_real": "2026-12-03",
    "fecha_captacion_estimada": false
+  },
+  "9d604f41-0b5f-48be-a916-33a4380fb41e": {
+   "fecha_captacion_real": "2026-12-09",
+   "fecha_captacion_estimada": false,
+   "origen_captacion": "B.d.r."
   }
  }
 }
