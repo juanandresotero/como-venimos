@@ -2055,7 +2055,12 @@
   "yo_referi": false,
   "ficha_vigente": true,
   "fecha_negociacion": "2025-05-05",
-  "ficha_completa_momento": null
+  "ficha_completa_momento": null,
+  "que_paso_despues": {
+   "motivo": "no_tiene_que_ver",
+   "propiedad": "9d604f41-0b5f-48be-a916-33a4380fb41e",
+   "fecha": "2026-12-10"
+  }
  },
  {
   "agente_compra": "Juan Andrés Otero",
