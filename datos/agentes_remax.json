@@ -49,12 +49,6 @@
    "slug": "agustin-gonzalez"
   },
   {
-   "id": "4e354dfc-5729-4b4c-8892-42c0dd913a0d",
-   "nombre": "Agustin Pereira",
-   "oficina_id": "a3f89fd7-599d-4883-90f6-e6b22b84c0af",
-   "slug": "agustin-pereira"
-  },
-  {
    "id": "45bcaad4-9efd-4d7b-987d-2e42136df907",
    "nombre": "Agustina Marquez",
    "oficina_id": "dd5bf580-a7c5-4729-ae8d-9745934a6ba8",
@@ -911,12 +905,6 @@
    "nombre": "Javier De Los Campos",
    "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
    "slug": "javier-de-los-campos"
-  },
-  {
-   "id": "4891eca6-ee08-4a7d-bfdc-a8df0b834712",
-   "nombre": "Jenifer Corbo",
-   "oficina_id": "898da160-d625-427f-99f8-23612b7dbe42",
-   "slug": "jenifer-corbo"
   },
   {
    "id": "55cfb790-91ff-4c12-a5c9-ae83edd05ff9",
@@ -2215,7 +2203,7 @@
    "slug": "alvaro-fernandez-del-campo"
   }
  ],
- "bajada_el": "2026-12-09",
+ "bajada_el": "2026-12-12",
  "oficinas": [
   {
    "direccion": "18 de Julio 320, Florida, Depto. De Florida, Uruguay",
