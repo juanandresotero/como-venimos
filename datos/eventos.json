@@ -940,5 +940,20 @@
   "internal_id": "940041154-236",
   "tipo": "alta",
   "titulo": "Venta 3 casas en Pinar norte con cochera y piscina"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "ahora": 17400.0,
+   "antes": 17700.0,
+   "moneda": "UYU"
+  },
+  "direccion": "Pastor 1200",
+  "entity_id": "b8e4aa94-a3ba-4904-925a-cfd7d0339781",
+  "fecha": "2026-12-14",
+  "id": "2026-12-14|b8e4aa94-a3ba-4904-925a-cfd7d0339781|cambio_precio",
+  "internal_id": "940041154-230",
+  "tipo": "cambio_precio",
+  "titulo": "Alquiler apartamento 1 dormitorio y patio Sayago"
  }
 ]

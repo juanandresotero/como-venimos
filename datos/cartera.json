@@ -849,6 +849,11 @@
     "fecha": "2026-11-18",
     "moneda": "UYU",
     "precio": 17700.0
+   },
+   {
+    "fecha": "2026-12-14",
+    "moneda": "UYU",
+    "precio": 17400.0
    }
   ],
   "internal_id": "940041154-230",
@@ -865,7 +870,7 @@
   "operacion": "alquiler",
   "origen_captacion": "Ref. Único",
   "posible_duplicado_de": null,
-  "precio": 17700.0,
+  "precio": 17400.0,
   "slug": "alquiler-apartamento-1-dormitorio-y-patio-sayago",
   "tipo": "departamento_estandar",
   "titulo": "Alquiler apartamento 1 dormitorio y patio Sayago",
