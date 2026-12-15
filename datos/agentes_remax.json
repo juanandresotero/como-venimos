@@ -607,12 +607,6 @@
    "slug": "fabian-montenegro"
   },
   {
-   "id": "b25fccec-b433-4afd-8a69-774abe216199",
-   "nombre": "Facundo Umpiérrez",
-   "oficina_id": "c8f4c6b2-c252-4b02-b7c0-07ce3dd2471d",
-   "slug": "facundo-umpierrez"
-  },
-  {
    "id": "bc804b02-cd48-4fcc-a205-c77b07b43b3b",
    "nombre": "Federico  Saralegui",
    "oficina_id": "54a7281c-ebdf-4667-90ed-235c67a12340",
@@ -1177,12 +1171,6 @@
    "slug": "lucas-dalla-valle-1"
   },
   {
-   "id": "f544d366-be70-4f61-8f99-824d5744f552",
-   "nombre": "Lucia  Martinez",
-   "oficina_id": "a3f89fd7-599d-4883-90f6-e6b22b84c0af",
-   "slug": "lucia-martinez"
-  },
-  {
    "id": "05710d73-21e6-41c5-b840-f9cba134c21f",
    "nombre": "Lucia Balbis",
    "oficina_id": "54a7281c-ebdf-4667-90ed-235c67a12340",
@@ -1193,6 +1181,12 @@
    "nombre": "Lucia Gonzalez",
    "oficina_id": "a3f89fd7-599d-4883-90f6-e6b22b84c0af",
    "slug": "lucia-gonzalez"
+  },
+  {
+   "id": "09c2ec27-819a-4a03-933a-991c63f00719",
+   "nombre": "Lucia Martinez",
+   "oficina_id": "d342d53d-cf32-4ee7-b422-d965e3c860c9",
+   "slug": "lucia-martinez"
   },
   {
    "id": "2ec69f17-67f1-4f82-b9ff-7c0ac5945236",
@@ -1571,12 +1565,6 @@
    "nombre": "Mitsuko Kurioka",
    "oficina_id": "c8f4c6b2-c252-4b02-b7c0-07ce3dd2471d",
    "slug": "mitsuko-kurioka"
-  },
-  {
-   "id": "ec087078-1b88-427d-91e3-179f039e0fdf",
-   "nombre": "Moravia DIAZ DE PEREZ ",
-   "oficina_id": "dcabe4e3-7e63-4451-b26f-2a60d581a08f",
-   "slug": "moravia-diaz-de-perez"
   },
   {
    "id": "a4e5f5ec-1ca6-482e-95ae-5aae4296f4b2",
@@ -2203,7 +2191,7 @@
    "slug": "alvaro-fernandez-del-campo"
   }
  ],
- "bajada_el": "2026-12-12",
+ "bajada_el": "2026-12-15",
  "oficinas": [
   {
    "direccion": "18 de Julio 320, Florida, Depto. De Florida, Uruguay",
