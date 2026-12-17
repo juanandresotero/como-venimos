@@ -955,5 +955,48 @@
   "internal_id": "940041154-230",
   "tipo": "cambio_precio",
   "titulo": "Alquiler apartamento 1 dormitorio y patio Sayago"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "estado": "publicada",
+   "moneda": "USD",
+   "precio": 80000.0
+  },
+  "direccion": "Cadillac 0",
+  "entity_id": "faa2db3f-a903-43ef-859f-e5ed494aba6a",
+  "fecha": "2026-12-17",
+  "id": "2026-12-17|faa2db3f-a903-43ef-859f-e5ed494aba6a|alta",
+  "internal_id": "940041154-237",
+  "tipo": "alta",
+  "titulo": "Se vende 2 casas en mismo padrón Ciudad del Plata"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "ahora": "reservada",
+   "antes": "publicada"
+  },
+  "direccion": "Ariel 5000",
+  "entity_id": "e6af7746-675f-486a-9af9-54964e631f81",
+  "fecha": "2026-12-17",
+  "id": "2026-12-17|e6af7746-675f-486a-9af9-54964e631f81|cambio_estado",
+  "internal_id": "940041154-231",
+  "tipo": "cambio_estado",
+  "titulo": "Alquiler Local Comercial en Sayago"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "ahora": "reservada",
+   "antes": "publicada"
+  },
+  "direccion": "Pastor 1200",
+  "entity_id": "b8e4aa94-a3ba-4904-925a-cfd7d0339781",
+  "fecha": "2026-12-17",
+  "id": "2026-12-17|b8e4aa94-a3ba-4904-925a-cfd7d0339781|cambio_estado",
+  "internal_id": "940041154-230",
+  "tipo": "cambio_estado",
+  "titulo": "Alquiler apartamento 1 dormitorio y patio Sayago"
  }
 ]
