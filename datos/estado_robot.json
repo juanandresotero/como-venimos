@@ -1,7 +1,7 @@
 {
- "error": "No se pudo bajar la cartera despues de 3 intentos: HTTP 401",
- "novedades": null,
- "ok": false,
- "propiedades": null,
+ "error": null,
+ "novedades": 2,
+ "ok": true,
+ "propiedades": 16,
  "ultima_corrida": "2026-12-21"
 }

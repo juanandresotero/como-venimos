@@ -1012,5 +1012,35 @@
   "internal_id": "940041154-226",
   "tipo": "cambio_estado",
   "titulo": "Venta apartamento 2 dormitorios en el Prado"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "estado": "publicada",
+   "moneda": "USD",
+   "precio": 99000.0
+  },
+  "direccion": "Antonio Zubillaga 500",
+  "entity_id": "4198b1f0-8559-43f2-97d2-a487b9983c01",
+  "fecha": "2026-12-21",
+  "id": "2026-12-21|4198b1f0-8559-43f2-97d2-a487b9983c01|alta",
+  "internal_id": "940041154-238",
+  "tipo": "alta",
+  "titulo": "Se venden 2 casas con renta 11% anual en La Teja"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "ahora": 17700.0,
+   "antes": 17400.0,
+   "moneda": "UYU"
+  },
+  "direccion": "Pastor 1200",
+  "entity_id": "b8e4aa94-a3ba-4904-925a-cfd7d0339781",
+  "fecha": "2026-12-21",
+  "id": "2026-12-21|b8e4aa94-a3ba-4904-925a-cfd7d0339781|cambio_precio",
+  "internal_id": "940041154-230",
+  "tipo": "cambio_precio",
+  "titulo": "Alquiler apartamento 1 dormitorio y patio Sayago"
  }
 ]

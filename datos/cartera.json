@@ -45,14 +45,14 @@
   "titulo": "Venta casa 3 dormitorios en casavalle con cochera",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-09-16",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "289eef8c-1a9c-4417-b483-8875104847ac": {
   "activa": false,
   "ambientes": 2,
   "banos": 1,
   "barrio": "La Blanqueada",
-  "desenlace_confirmado": null,
+  "desenlace_confirmado": "retirada",
   "desenlace_propuesto": "caida",
   "direccion": "Jose Batlle y Ordoñes 2500",
   "dormitorios": 1,
@@ -237,7 +237,7 @@
   "titulo": "Venta apartamento 2 dormitorios en el Prado",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-10-19",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "38987f80-3eb7-4653-93df-da695a27575b": {
   "activa": false,
@@ -287,6 +287,54 @@
   "visto_primera_vez": "2026-09-03",
   "visto_ultima_vez": "2026-09-23"
  },
+ "4198b1f0-8559-43f2-97d2-a487b9983c01": {
+  "activa": true,
+  "ambientes": 6,
+  "banos": 2,
+  "barrio": "La teja",
+  "desenlace_confirmado": null,
+  "desenlace_propuesto": null,
+  "direccion": "Antonio Zubillaga 500",
+  "dormitorios": 4,
+  "entity_id": "4198b1f0-8559-43f2-97d2-a487b9983c01",
+  "estado": "publicada",
+  "estado_al_desaparecer": null,
+  "fecha_captacion_estimada": true,
+  "fecha_captacion_real": "2026-12-21",
+  "fecha_desaparicion": null,
+  "fecha_negociacion": null,
+  "fecha_reservada": null,
+  "foto_portada": "listings/4198b1f0-8559-43f2-97d2-a487b9983c01/b664f2b5-6e8b-48d3-8686-00454cec64ce",
+  "gastos_comunes": 0.0,
+  "historial_precio": [
+   {
+    "fecha": "2026-12-21",
+    "moneda": "USD",
+    "precio": 99000.0
+   }
+  ],
+  "internal_id": "940041154-238",
+  "lat": -34.8575484,
+  "link": "https://www.remax.com.uy/listings/se-venden-2-casas-con-renta-11-anual-en-la-teja",
+  "listing_id": 36061,
+  "lon": -56.2350048,
+  "m2_cubierto": 85.0,
+  "m2_terreno": 329.0,
+  "m2_total": 100.0,
+  "moneda": "USD",
+  "moneda_gastos": "UYU",
+  "notas": "",
+  "operacion": "venta",
+  "origen_captacion": null,
+  "posible_duplicado_de": null,
+  "precio": 99000.0,
+  "slug": "se-venden-2-casas-con-renta-11-anual-en-la-teja",
+  "tipo": "casa",
+  "titulo": "Se venden 2 casas con renta 11% anual en La Teja",
+  "usar_en_proyeccion": true,
+  "visto_primera_vez": "2026-12-21",
+  "visto_ultima_vez": "2026-12-21"
+ },
  "45e27b03-b19a-4654-a163-4d0bf3307fac": {
   "activa": true,
   "ambientes": 3,
@@ -333,7 +381,7 @@
   "titulo": "Venta Apartamento en Malvin Norte de 2 dormitorios",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "49742a10-5af5-43a0-b654-053e6bf30988": {
   "activa": true,
@@ -381,7 +429,7 @@
   "titulo": "Alquiler 2 dormitorios apartamento punta de rieles",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-03",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "5cc5a0b6-bbe0-4e8e-b3c9-6581bc5759e6": {
   "activa": false,
@@ -525,7 +573,7 @@
   "titulo": "Venta casa de dos dormitorios en Peñarol con patio",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-12",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "90a7d087-db00-480d-a242-cb6a8aec667e": {
   "activa": true,
@@ -578,7 +626,7 @@
   "titulo": "Se vende casa 4 dormitorios con parrillero Colon",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-12",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "986825da-d525-404a-be62-faf3d53a0ad9": {
   "activa": true,
@@ -626,7 +674,7 @@
   "titulo": "venta 2 casas en mismo padron en colon",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-24",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "99be19a0-068d-4258-8719-3bac251cee0e": {
   "activa": false,
@@ -722,7 +770,7 @@
   "titulo": "Venta 3 casas en Pinar norte con cochera y piscina",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-09",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "a355f1fe-efc5-4a5a-87a5-c6d33f82bd4f": {
   "activa": false,
@@ -854,6 +902,11 @@
     "fecha": "2026-12-14",
     "moneda": "UYU",
     "precio": 17400.0
+   },
+   {
+    "fecha": "2026-12-21",
+    "moneda": "UYU",
+    "precio": 17700.0
    }
   ],
   "internal_id": "940041154-230",
@@ -870,13 +923,13 @@
   "operacion": "alquiler",
   "origen_captacion": "Ref. Único",
   "posible_duplicado_de": null,
-  "precio": 17400.0,
+  "precio": 17700.0,
   "slug": "alquiler-apartamento-1-dormitorio-y-patio-sayago",
   "tipo": "departamento_estandar",
   "titulo": "Alquiler apartamento 1 dormitorio y patio Sayago",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-18",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "b92c08fe-fc75-4014-8708-5bbe9f3118fe": {
   "activa": false,
@@ -972,7 +1025,7 @@
   "titulo": "Venta terreno y gran Casa 4 dorm. Barros Blancos",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "c9e235a6-5bb0-47a6-b9aa-62b2283bb94a": {
   "activa": true,
@@ -1020,7 +1073,7 @@
   "titulo": "Venta Apartamento 2 dormitorios Cordon con jacuzzi",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "c9f554b2-5290-4e2f-9b88-fdac4cbd67d7": {
   "activa": false,
@@ -1116,7 +1169,7 @@
   "titulo": "Venta salón 3 dormitorios cochera paso de la arena",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "d5bca2d1-8ad6-434e-bb7e-ab50a3b61d1c": {
   "activa": true,
@@ -1169,7 +1222,7 @@
   "titulo": "Venta 2 dormitorios apartamento punta de rieles",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-03",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "d8d7855f-b0bb-4122-bc7e-74c987f50396": {
   "activa": false,
@@ -1265,14 +1318,14 @@
   "titulo": "Alquiler Local Comercial en Sayago",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-20",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  },
  "ef3b2daf-c46d-4f0b-901b-2686f89b915e": {
   "activa": false,
   "ambientes": 2,
   "banos": 1,
   "barrio": "La Blanqueada",
-  "desenlace_confirmado": null,
+  "desenlace_confirmado": "retirada",
   "desenlace_propuesto": "caida",
   "direccion": "Jose Batlle y Ordoñes 2500",
   "dormitorios": 1,
@@ -1409,6 +1462,6 @@
   "titulo": "Se vende 2 casas en mismo padrón Ciudad del Plata",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-17",
-  "visto_ultima_vez": "2026-12-20"
+  "visto_ultima_vez": "2026-12-21"
  }
 }
