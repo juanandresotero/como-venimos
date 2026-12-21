@@ -3584,21 +3584,12 @@
   "origen_captacion": "Ref. Único",
   "estado": "en_curso",
   "ficha_completa": true,
-  "puntas_confirmadas": false,
+  "puntas_confirmadas": true,
   "notas": "",
   "manual": true,
   "atajo": "alquiler",
   "nacio_solo": true,
-  "avisos": [
-   {
-    "tipo": "lo_hice_solo",
-    "detalle": "Este negocio lo abrí yo, porque la propiedad quedó reservada en RE/MAX. Revisá que esté bien."
-   },
-   {
-    "tipo": "revisar_puntas",
-    "detalle": "Está contando 1 punta. Confirmalo: si los dos lados fueron tuyos son 2 y la ganancia es el doble."
-   }
-  ],
+  "avisos": [],
   "precio_publicado": 17400,
   "baja_sobre_publicado": -0.0172,
   "ficha_vigente": true,
@@ -3613,7 +3604,8 @@
    "nombre": "Martin Sedes",
    "telefono": "+59897256353"
   },
-  "ficha_completa_momento": "reservada"
+  "ficha_completa_momento": "reservada",
+  "visto_bueno": true
  },
  {
   "id": "manual-11",
