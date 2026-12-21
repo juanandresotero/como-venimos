@@ -472,11 +472,32 @@ const nombreDeLinea = (linea) => (/[.?!:]$/.test(linea.grupo) ? linea.grupo : `$
 /* UNA TARJETA POR PROPIEDAD. Adentro, una linea por aviso: en rojo las que piden algo,
    en gris las informativas. El boton de abajo abre el negocio (o la propiedad) y ahi quedan
    marcados en rojo los campos que faltan. */
+/* LO QUE VIO EL ROBOT, en una línea gris arriba de la tarjeta: si entró, se fue, se reservó o
+   está en negociación. Lo pidió Juan (2026-12-21): primero qué cambió, después qué falta. */
+function queVioElRobot(p, anio, hoy) {
+  if (!p) return "";
+  const cuando = (f) => (f ? ` el ${fechaCorta(f, anio)}` : "");
+  if (!p.activa) return `Se fue de RE/MAX${cuando(p.fecha_desaparicion)}`;
+  if (p.estado === "reservada") return `Reservada${cuando(p.fecha_reservada)}`;
+  if (p.estado === "en_negociacion") return `En negociación${cuando(p.fecha_negociacion)}`;
+  const hace30 = new Date(Date.parse(`${hoy}T00:00:00Z`) - 30 * 86400000).toISOString().slice(0, 10);
+  if (p.visto_primera_vez && p.visto_primera_vez >= hace30) return `Entró a tu cartera${cuando(p.visto_primera_vez)}`;
+  return "Publicada";
+}
+
+/* Las únicas preguntas que se contestan sin abrir nada: si es la que le referiste a un colega,
+   y si una propiedad está publicada dos veces. Son un sí o un no; todo lo demás se completa
+   en la ficha y se guarda con "Guardar cambios". */
+const SE_CONTESTAN_ACA = new Set(["referida_candidata", "posible_duplicado"]);
+
 function dibujarTarjeta(tarjeta, estado) {
   const anio = Number(estado.hoy.slice(0, 4));
+  const propiedad = tarjeta.entity_id ? (estado.datos.cartera || {})[tarjeta.entity_id] : null;
+  const vio = queVioElRobot(propiedad, anio, estado.hoy);
   const marca = nodo(html`
     <section class="aviso-propiedad ${tarjeta.urgente ? "urgente" : ""}">
       <p class="aviso-titulo">${escapar(tarjeta.titulo)}</p>
+      ${vio ? html`<p class="apunte aviso-robot">El robot vio: ${escapar(vio)}</p>` : ""}
       <ul class="aviso-lineas"></ul>
       <div class="botonera aviso-abrir"></div>
     </section>
@@ -488,25 +509,23 @@ function dibujarTarjeta(tarjeta, estado) {
     li.className = `aviso-linea ${linea.urgente ? "pide" : "informa"}`;
     li.innerHTML = html`
       <p class="aviso-linea-texto"><strong>${escapar(nombreDeLinea(linea))}</strong>
-        ${escapar(linea.detalle)}${
-          linea.fecha ? ` <span class="capa-sub">· ${fechaCorta(linea.fecha, anio)}</span>` : ""
-        }</p>
+        ${escapar(linea.detalle)}</p>
       <div class="botonera"></div>
     `;
-    /* Los botones de la linea son los que RESUELVEN algo ("Está bien", "Sí / No", "Ya lo
-       resolví"). Abrir lo hace la tarjeta entera, una sola vez. */
     const botonera = li.querySelector(".botonera");
-    for (const accion of accionesDe(linea).filter((a) => a.tipo !== "ficha" && a.tipo !== "propiedad")) {
-      botonera.append(botonDeAccion(accion, linea, estado, false));
+    if (SE_CONTESTAN_ACA.has(linea.clave)) {
+      for (const accion of accionesDe(linea)) botonera.append(botonDeAccion(accion, linea, estado, false));
     }
     if (!botonera.children.length) botonera.remove();
     lista.append(li);
   }
 
+  /* UN SOLO BOTÓN: abre la ficha donde está en rojo lo que hay que cambiar. Con negocio abierto,
+     la del negocio (que trae también lo que falta de su propiedad); si no, la de la propiedad. */
   const abrir = tarjeta.negocio_id
-    ? { tipo: "ficha", destino: tarjeta.negocio_id, texto: "Abrir y completar" }
+    ? { tipo: "ficha", destino: tarjeta.negocio_id, texto: "Completar ›" }
     : tarjeta.entity_id
-      ? { tipo: "propiedad", destino: tarjeta.entity_id, texto: "Ver y editar" }
+      ? { tipo: "propiedad", destino: tarjeta.entity_id, texto: "Completar ›" }
       : null;
   const zona = marca.querySelector(".aviso-abrir");
   if (abrir) zona.append(botonDeAccion(abrir, tarjeta, estado, true));

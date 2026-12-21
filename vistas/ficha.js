@@ -7,6 +7,7 @@ import {
   editarNegocio, editarPropiedad, borrarNegocio, confirmarFechaDelRobot,
 } from "../lib/guardado.js";
 import { PIDEN_VISTO_BUENO } from "../lib/motor.js";
+import { loQueFalta, datosDeLaPropiedad, botonGuardarCambios } from "./guardar-cambios.js";
 import {
   plata, plataUSD, escapar, fechaRazonable, numeroDesde, formatearMientrasEscribe,
 } from "../lib/formato.js";
@@ -133,6 +134,12 @@ export function dibujarFicha(estado) {
     </section>
   `));
 
+  /* Lo que el aviso de Hoy decía en rojo, en el mismo rojo, y lo que falta de su propiedad
+     (precio al que se cierra, origen) para cargarlo sin salir de acá. */
+  const filtro = { negocio_id: n.id, entity_id: n.entity_id_cartera || null };
+  trozo.append(loQueFalta(estado, filtro));
+  if (n.entity_id_cartera) trozo.append(datosDeLaPropiedad(estado, n.entity_id_cartera));
+
   /* Lo que espera el visto bueno va arriba de todo, con el botón para darlo. Si está ese
      cartel no se pone además el de "está caído": dicen lo mismo y uno ya lo explica. */
   const pideVisto = [...falta].find((tipo) => PIDEN_VISTO_BUENO[tipo]);
@@ -152,6 +159,7 @@ export function dibujarFicha(estado) {
      segundo botón igual más abajo era decir lo mismo dos veces. */
   if (n.estado !== "cerrado" && !falta.has("cerrar_negocio")) trozo.append(seCayo(n, estado));
   if (n.manual) trozo.append(borrar(n, estado));
+  trozo.append(botonGuardarCambios(estado, filtro));
 
   trozo.getElementById("volver").addEventListener("click", () => estado.irA("negocios"));
   return trozo;

@@ -632,9 +632,11 @@ test("una tarjeta sin lineas rojas es gris y va despues de las rojas", () => {
     p2: { entity_id: "p2", activa: true, estado: "publicada", direccion: "Zeta 10",
       visto_primera_vez: "2026-08-17" },
   };
-  const solaAlta = { id: "e2", entity_id: "p2", tipo: "alta", direccion: "Zeta 10",
+  /* Una noticia que no pide un dato. (El origen que falta ya no sirve de ejemplo: desde
+     2026-12-21 va en rojo, como todo lo que pide un cambio.) */
+  const soloNoticia = { id: "e2", entity_id: "p2", tipo: "posible_duplicado", direccion: "Zeta 10",
     fecha: "2026-11-18", detalle: {} };
-  const lista = bandeja([negocioDeMinas()], [solaAlta], "2026-11-18", cartera);
+  const lista = bandeja([negocioDeMinas()], [soloNoticia], "2026-11-18", cartera);
   assert.deepEqual(lista.map((t) => t.entity_id), ["p1", "p2"]);
   assert.equal(lista[0].urgente, true);
   assert.equal(lista[1].urgente, false);

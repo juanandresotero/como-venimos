@@ -13,7 +13,7 @@
    abrir y al volver a la app, y recarga sola cuando el service worker nuevo toma el
    mando. Entre las dos, abrir y cerrar la app alcanza para actualizarse. */
 
-const CACHE = "como-venimos-v178";
+const CACHE = "como-venimos-v179";
 
 const ARMAZON = [
   "./",
@@ -61,6 +61,7 @@ const ARMAZON = [
   "./lib/tema.js",
   "./imagenes/remax-globo.png",
   "./vistas/salud.js",
+  "./vistas/guardar-cambios.js",
   "./vistas/hoy.js",
   "./vistas/negocios.js",
   "./vistas/ficha.js",

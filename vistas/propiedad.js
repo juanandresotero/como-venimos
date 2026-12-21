@@ -11,6 +11,7 @@ import {
 } from "../lib/cartera.js";
 import { ORIGENES, QUE_PASO_DESPUES } from "../lib/catalogos.js";
 import { negocioAnteriorSinContestar } from "../lib/cruce.js";
+import { loQueFalta, botonGuardarCambios } from "./guardar-cambios.js";
 
 /* Un valor cargado que no este en la lista se conserva como opcion, en vez de dejar el
    desplegable vacio como si faltara el dato. */
@@ -44,12 +45,15 @@ export function dibujarPropiedad(estado) {
   }
 
   const trozo = document.createDocumentFragment();
+  const filtro = { entity_id: p.entity_id };
   trozo.append(cabecera(p, estado));
+  trozo.append(loQueFalta(estado, filtro));
   trozo.append(acciones(p, estado));
   trozo.append(plataQueDio(p, estado));
   trozo.append(datosDelRobot(p));
   trozo.append(tiempo(p));
   trozo.append(campos(p, estado));
+  trozo.append(botonGuardarCambios(estado, filtro));
   return trozo;
 }
 

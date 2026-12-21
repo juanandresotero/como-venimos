@@ -184,6 +184,13 @@ function dibujarBarraGuardado(situacion, mensaje) {
     barra.hidden = true;
     return;
   }
+  /* En las fichas manda su propio "Guardar cambios" (Juan, 2026-12-21). Dos botones de guardar
+     en la misma pantalla eran dos lugares para lo mismo. La barra sólo vuelve para decir
+     "Guardando…", "Guardado" o el error. */
+  if (!situacion && (estado.vista === "ficha" || estado.vista === "propiedad")) {
+    barra.hidden = true;
+    return;
+  }
   barra.hidden = false;
   barra.className = `barra-guardado${situacion ? ` ${situacion}` : ""}`;
   texto.textContent = mensaje || resumenCambios(estado);
