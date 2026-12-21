@@ -30,13 +30,42 @@ class TestTraerListings(unittest.TestCase):
             self.assertEqual(api.traer_listings(), [])
 
     def test_falla_si_la_api_dice_que_hay_mas_de_las_que_mando(self):
-        # Proteccion contra paginado silencioso: si algun dia tiene mas de 200 propiedades,
-        # preferimos que reviente antes que grabar una cartera incompleta y dar de baja
-        # propiedades que en realidad estan vivas.
+        # Proteccion contra paginado silencioso: preferimos que reviente antes que grabar
+        # una cartera incompleta y dar de baja propiedades que en realidad estan vivas.
         with mock.patch.object(api, "bajar", return_value=respuesta([{"id": 1}], total=250)):
             with self.assertRaises(RuntimeError) as caso:
                 api.traer_listings()
         self.assertIn("250", str(caso.exception))
+
+    def test_junta_todas_las_paginas(self):
+        # La entrada nueva de RE/MAX manda de a 24 como mucho.
+        primera = [{"id": i} for i in range(24)]
+        segunda = [{"id": i} for i in range(24, 30)]
+        tandas = [respuesta(primera, total=30), respuesta(segunda, total=30)]
+        with mock.patch.object(api, "bajar", side_effect=tandas) as pedido:
+            self.assertEqual(len(api.traer_listings()), 30)
+        self.assertIn("page=1", pedido.call_args_list[1].args[0])
+
+    def test_pide_con_un_solo_filtro(self):
+        # Con dos `eq` la entrada nueva se queda con el ultimo y pierde el del agente.
+        url = api.url_de(api.ASOCIADO)
+        self.assertEqual(url.count("eq="), 1)
+        self.assertIn(f"eq=associateId:{api.ASOCIADO}", url)
+
+    def test_si_llegan_propiedades_de_otro_agente_revienta(self):
+        # Paso el 2026-12-21: RE/MAX ignoro el filtro y mando las 3.513 del pais. Grabar eso
+        # como la cartera de Juan seria un desastre.
+        ajena = {"id": 9, "associate": {"id": "otro-agente"}}
+        mia = {"id": 1, "associate": {"id": api.ASOCIADO}}
+        with mock.patch.object(api, "bajar", return_value=respuesta([mia, ajena])):
+            with self.assertRaises(RuntimeError) as caso:
+                api.traer_listings()
+        self.assertIn("otros agentes", str(caso.exception))
+
+    def test_los_emprendimientos_quedan_afuera(self):
+        lista = [{"id": 1, "entrepreneurship": False}, {"id": 2, "entrepreneurship": True}]
+        with mock.patch.object(api, "bajar", return_value=respuesta(lista)):
+            self.assertEqual(api.traer_listings(), [lista[0]])
 
 
 class TestBajar(unittest.TestCase):
@@ -51,7 +80,7 @@ class TestBajar(unittest.TestCase):
 
         with mock.patch("urllib.request.urlopen", side_effect=falla_la_primera), \
              mock.patch("time.sleep"):
-            self.assertEqual(api.bajar(intentos=3, espera=0), {"ok": True})
+            self.assertEqual(api.bajar("https://x", intentos=3, espera=0), {"ok": True})
         self.assertEqual(len(intentos), 2)
 
     def test_json_roto_tambien_reintenta(self):
@@ -59,14 +88,27 @@ class TestBajar(unittest.TestCase):
         respuestas = [respuesta_http(b'{"ok": tru'), respuesta_http(b'{"ok": true}')]
         with mock.patch("urllib.request.urlopen", side_effect=respuestas), \
              mock.patch("time.sleep"):
-            self.assertEqual(api.bajar(intentos=3, espera=0), {"ok": True})
+            self.assertEqual(api.bajar("https://x", intentos=3, espera=0), {"ok": True})
 
     def test_si_falla_siempre_avisa_con_un_error_claro(self):
         with mock.patch("urllib.request.urlopen", side_effect=TimeoutError("se colgo")), \
              mock.patch("time.sleep"):
             with self.assertRaises(RuntimeError) as caso:
-                api.bajar(intentos=2, espera=0)
+                api.bajar("https://x", intentos=2, espera=0)
         self.assertIn("2 intentos", str(caso.exception))
+
+
+class TestPorLaWeb(unittest.TestCase):
+    def test_la_api_vieja_se_pide_por_el_sitio_de_remax(self):
+        from robot import navegador
+        self.assertEqual(
+            navegador.por_la_web(api.url_de("x")),
+            "https://www.remax.com.uy/api/listings/findAllWithEntrepreneurships"
+            "?page=0&pageSize=24&eq=associateId:x")
+
+    def test_otra_direccion_queda_igual(self):
+        from robot import navegador
+        self.assertEqual(navegador.por_la_web("https://x/y"), "https://x/y")
 
 
 class TestConNavegador(unittest.TestCase):

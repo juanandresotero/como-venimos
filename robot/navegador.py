@@ -40,9 +40,20 @@ def _pagina():
     return _abierto["pagina"]
 
 
+# DESDE EL 2026-12-21 la API de siempre (api-ar.redremax.com) contesta 401 hasta desde la
+# pagina: la web de RE/MAX ahora pide los datos a su PROPIO sitio (www.remax.com.uy/api/...)
+# y es ese servidor el que habla con la API. Se pide por ahi, igual que la web.
+API_VIEJA = "https://api-ar.redremax.com/remaxweb-uy/api/"
+API_DE_LA_WEB = "https://www.remax.com.uy/api/"
+
+
+def por_la_web(url: str) -> str:
+    return API_DE_LA_WEB + url[len(API_VIEJA):] if url.startswith(API_VIEJA) else url
+
+
 def pedir(url: str):
     """El JSON de la URL. Cualquier problema sale como ValueError, que api.bajar reintenta."""
-    estado, cuerpo = _pagina().evaluate(_PEDIR_DESDE_LA_PAGINA, url)
+    estado, cuerpo = _pagina().evaluate(_PEDIR_DESDE_LA_PAGINA, por_la_web(url))
     if estado != 200:
         raise ValueError(f"HTTP {estado}")
     return json.loads(cuerpo)
