@@ -3566,10 +3566,10 @@
   "tipo_negocio": "alquiler",
   "es_suplencia": false,
   "yo_referi": false,
-  "puntas": 2,
+  "puntas": 1,
   "agente_vende": "Juan Andrés Otero",
-  "agente_compra": "Juan Andrés Otero",
-  "pct_comision_total": 2,
+  "agente_compra": "Otra Oficina",
+  "pct_comision_total": 1,
   "fecha_inicio": "2026-11-17",
   "fecha_negociacion": null,
   "fecha_boleto": "2026-12-17",
@@ -3578,12 +3578,12 @@
   "direccion": "Pastor 1200",
   "barrio": "Sayago",
   "tipo_propiedad": "departamento_estandar",
-  "precio_operacion": 17400,
+  "precio_operacion": 17700,
   "moneda": "UYU",
   "tipo_cambio": 40.13,
   "origen_captacion": "Ref. Único",
   "estado": "en_curso",
-  "ficha_completa": false,
+  "ficha_completa": true,
   "puntas_confirmadas": false,
   "notas": "",
   "manual": true,
@@ -3596,19 +3596,24 @@
    },
    {
     "tipo": "revisar_puntas",
-    "detalle": "Está contando LAS DOS PUNTAS. Si al comprador lo trajo otro agente es una sola, y esta ganancia vale la mitad de lo que dice."
+    "detalle": "Está contando 1 punta. Confirmalo: si los dos lados fueron tuyos son 2 y la ganancia es el doble."
    }
   ],
   "precio_publicado": 17400,
-  "baja_sobre_publicado": 0,
-  "ficha_vigente": false,
+  "baja_sobre_publicado": -0.0172,
+  "ficha_vigente": true,
   "regimen_comision": "ref_otro_colega",
-  "base": 867.1816596062795,
-  "facturacion": 867.18,
-  "ganancia": 292.67,
+  "base": 441.0665337652629,
+  "facturacion": 441.07,
+  "ganancia": 148.86,
   "categoria_vigente": "RAP",
   "recalculado": true,
-  "fecha_fin_estimada": false
+  "fecha_fin_estimada": false,
+  "cliente_vendedor": {
+   "nombre": "Martin Sedes",
+   "telefono": "+59897256353"
+  },
+  "ficha_completa_momento": "reservada"
  },
  {
   "id": "manual-11",
