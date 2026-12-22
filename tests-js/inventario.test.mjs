@@ -371,3 +371,18 @@ test("y una vez cargados funcionan igual que cualquier cosa del inventario", () 
   assert.match(comoSeLee(amb.items[0]), /funciona bien/);
   assert.equal(conCantidad(amb.items[1]), "Sillas x4");
 });
+
+/* EL ID DE UN INVENTARIO NO SE PUEDE REPETIR NUNCA, ni abriendo la app otro día (Juan,
+   2026-12-22: "elegía distintas habitaciones y me salían las fotos de otro inventario").
+   El id se contaba desde cero cada vez que se abría la app: el primer inventario de cada día
+   se llamaba "inv-1". Las fotos se guardan por ese id, así que se mezclaban, y al guardar el
+   nuevo PISABA al viejo que se llamaba igual. Cada import con otra "?" es una app recién
+   abierta. */
+test("dos inventarios hechos en dos aperturas distintas de la app no se llaman igual", async () => {
+  const ayer = await import("../lib/inventario.js?ayer");
+  const hoy = await import("../lib/inventario.js?hoy");
+  const a = ayer.nuevoInventario("2026-12-21");
+  const b = hoy.nuevoInventario("2026-12-22");
+  assert.notEqual(a.id, b.id);
+  assert.notEqual(ayer.nuevoAmbiente("dormitorio").id, hoy.nuevoAmbiente("dormitorio").id);
+});
