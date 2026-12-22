@@ -386,3 +386,18 @@ test("dos inventarios hechos en dos aperturas distintas de la app no se llaman i
   assert.notEqual(a.id, b.id);
   assert.notEqual(ayer.nuevoAmbiente("dormitorio").id, hoy.nuevoAmbiente("dormitorio").id);
 });
+
+/* EL CELULAR LE PEGA "http://" ADELANTE AL ID al pegarlo, porque termina en ".com" y lo toma
+   por una dirección web. Google contesta "invalid_client" sin decir por qué, y se fue una tarde
+   en encontrarlo (Juan, 2026-12-22). La app lo limpia sola. */
+test("el ID de Google se guarda limpio aunque el celular le agregue http:// o espacios", async () => {
+  const { guardar, leer } = await import("../lib/google-id.js");
+  const caja = new Map();
+  const almacen = { getItem: (k) => caja.get(k) ?? null, setItem: (k, v) => caja.set(k, v),
+    removeItem: (k) => caja.delete(k) };
+  const bueno = "798533575115-nppfnokpvgrbglu9k34h8rfu140qsn19.apps.googleusercontent.com";
+  for (const pegado of [`http://${bueno}`, ` https://${bueno}/ `, `HTTP://${bueno}`, bueno]) {
+    assert.equal(guardar(pegado, almacen), bueno);
+    assert.equal(leer(almacen), bueno);
+  }
+});
