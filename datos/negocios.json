@@ -3138,8 +3138,13 @@
   "manual": true,
   "atajo": "venta",
   "fecha_negociacion": "2026-10-20",
-  "avisos": [],
-  "ficha_vigente": true,
+  "avisos": [
+   {
+    "tipo": "cerrar_negocio",
+    "detalle": "La propiedad se fue de RE/MAX el 2026-12-22 estando reservada. ¿Se vendió o se cayó?"
+   }
+  ],
+  "ficha_vigente": false,
   "regimen_comision": "captacion_mia",
   "base": 9150,
   "facturacion": 9150,
@@ -3310,7 +3315,7 @@
   "fecha_inicio": "2025-01-30",
   "fecha_negociacion": "2026-08-17",
   "fecha_boleto": "2026-12-09",
-  "fecha_fin": null,
+  "fecha_fin": "2026-12-22",
   "entity_id_cartera": "cab1949c-02eb-445f-989a-68c5f31523df",
   "direccion": "Camino Tomkinson 2200",
   "barrio": "Paso de la Arena",
@@ -3319,15 +3324,20 @@
   "moneda": "USD",
   "tipo_cambio": null,
   "origen_captacion": "Ref. Martin",
-  "estado": "en_curso",
+  "estado": "cerrado",
   "ficha_completa": true,
   "puntas_confirmadas": true,
   "notas": "",
   "manual": true,
   "atajo": "venta",
   "nacio_solo": true,
-  "avisos": [],
-  "ficha_vigente": true,
+  "avisos": [
+   {
+    "tipo": "cierre_por_revisar",
+    "detalle": "Ya cuenta como cobrado desde el 2026-12-22. Revisá que esté todo bien y tocá \"Ficha completa\"."
+   }
+  ],
+  "ficha_vigente": false,
   "regimen_comision": "ref_martin",
   "base": 3120,
   "facturacion": 1560,
