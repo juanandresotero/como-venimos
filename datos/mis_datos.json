@@ -144,7 +144,8 @@
   "b8e4aa94-a3ba-4904-925a-cfd7d0339781": {
    "origen_captacion": "Ref. Único",
    "fecha_captacion_real": "2026-11-17",
-   "fecha_captacion_estimada": false
+   "fecha_captacion_estimada": false,
+   "precio_negociacion": 17700
   },
   "d5bca2d1-8ad6-434e-bb7e-ab50a3b61d1c": {
    "origen_captacion": "Ref. Martin",
