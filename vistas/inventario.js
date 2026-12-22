@@ -834,7 +834,8 @@ function elPie(estado) {
         };
       }
 
-      const salida = await drive.subirInventario(token, abierto, lasFotos, {
+      const salida = await drive.subirInventario(token, abierto,
+        fotos.lasDeSusAmbientes(lasFotos, abierto), {
         que,
         pdf,
         avisar: (hechas, total, que) => {

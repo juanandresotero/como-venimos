@@ -121,3 +121,18 @@ test("si alguna foto no se pudo leer, se dice cuántas", () => {
   assert.equal(avisoDeFotosRotas(3, 20), "3 de las 20 no se pudieron leer: volvé a elegirlas");
   assert.equal(avisoDeFotosRotas(1, 1), "la foto no se pudo leer: volvé a elegirla");
 });
+
+/* SÓLO LAS FOTOS DE LOS AMBIENTES QUE TIENE EL INVENTARIO (Juan, 2026-12-22, Camino Ariel).
+   Por el id repetido quedaron pegadas fotos de otro inventario, entre ellas una "Azotea" que
+   Camino Ariel no tiene: no se veían en pantalla —no había dónde borrarlas— pero subían al
+   Drive. Lo que no se ve no se sube. */
+test("al Drive van sólo las fotos de los ambientes que tiene el inventario", async () => {
+  const { lasDeSusAmbientes } = await import("../lib/fotos.js");
+  const inventario = { ambientes: [{ id: "a1", nombre: "Baño" }, { id: "a2", nombre: "Cocina" }] };
+  const fotos = [
+    { id: 1, ambiente: "Baño" }, { id: 2, ambiente: "Azotea" },
+    { id: 3, ambiente: "Cocina" }, { id: 4, ambiente: "Dormitorio 2" },
+  ];
+  assert.deepEqual(lasDeSusAmbientes(fotos, inventario).map((f) => f.id), [1, 3]);
+  assert.deepEqual(lasDeSusAmbientes(fotos, null), []);
+});
