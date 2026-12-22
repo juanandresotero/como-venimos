@@ -7,7 +7,7 @@
    queda como está y el aviso se va (`dejarComoEstan`). */
 
 import { bandeja, lineasDe, sinAtender } from "../lib/pendientes.js";
-import { dejarComoEstan, editarPropiedad, hayCambios } from "../lib/guardado.js";
+import { dejarComoEstan, editarPropiedad, hayCambios, SE_DAN_POR_VISTOS_AL_GUARDAR } from "../lib/guardado.js";
 import { ORIGENES } from "../lib/catalogos.js";
 import { etiquetaDelPrecioNegociado } from "../lib/cartera.js";
 import { plata, escapar, numeroDesde, formatearMientrasEscribe } from "../lib/formato.js";
@@ -131,7 +131,8 @@ export function botonGuardarCambios(estado, filtro) {
   const decir = (texto) => { mensaje.textContent = texto; mensaje.hidden = false; };
 
   boton.addEventListener("click", async () => {
-    const rojas = lineasDeLaFicha(estado, filtro).filter((l) => l.urgente);
+    const lineas = lineasDeLaFicha(estado, filtro);
+    const rojas = lineas.filter((l) => l.urgente);
     if (rojas.length) {
       const lista = rojas.map((l) => `• ${nombreDe(l)}`).join("\n");
       const seguro = window.confirm(
@@ -139,6 +140,7 @@ export function botonGuardarCambios(estado, filtro) {
       if (!seguro) return;
       dejarComoEstan(estado, rojas);
     }
+    dejarComoEstan(estado, lineas.filter((l) => !l.urgente && SE_DAN_POR_VISTOS_AL_GUARDAR.has(l.clave)));
     if (!hayCambios(estado)) {
       decir("No hay cambios para guardar.");
       return;

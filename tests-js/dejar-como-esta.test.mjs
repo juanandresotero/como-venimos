@@ -8,7 +8,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { bandeja, derivar, lineasDe, sinAtender } from "../lib/pendientes.js";
-import { dejarComoEstan } from "../lib/guardado.js";
+import { dejarComoEstan, SE_DAN_POR_VISTOS_AL_GUARDAR } from "../lib/guardado.js";
 import { fusionar } from "../lib/cartera.js";
 import { revisar } from "../lib/motor.js";
 
@@ -133,4 +133,31 @@ test("el precio de una reservada se deja como está para ESE estado", () => {
   const e = estado([], { "p-1": reservada() });
   dejarComoEstan(e, [{ clave: "falta_precio_negociacion", entity_id: "p-1" }]);
   assert.equal(e.datos.mis_datos.cartera["p-1"].precio_como_esta, "reservada");
+});
+
+/* "YA COBRADOS: REVISÁ Y DALOS POR COMPLETOS" (Juan, 2026-12-22, Minas 1600 y Tomkinson 2200).
+   Contestó "¿qué pasó?", abrió la ficha, tocó "Guardar cambios"... y el aviso seguía en Hoy,
+   porque sólo se iba con el botón viejo "Ficha completa". Guardar la ficha ES darla por
+   revisada: no es rojo, así que no pregunta nada, pero se va. */
+test("un cobrado por revisar se da por completo al guardar la ficha, y no vuelve", () => {
+  const negocios = [{
+    id: "n-1", entity_id_cartera: "p-1", estado: "cerrado", estado_a_mano: true, tipo_negocio: "venta",
+    direccion: "Minas 1600", puntas: 2, puntas_confirmadas: true, precio_operacion: 150000,
+    regimen_comision: "captacion_mia", origen_captacion: "B.d.r.", barrio: "Cordon",
+    agente_vende: "Juan Andrés Otero", agente_compra: "Juan Andrés Otero",
+    fecha_inicio: "2026-04-28", fecha_negociacion: "2026-10-20", fecha_boleto: "2026-11-19",
+    fecha_fin: "2026-12-22", ficha_completa: true, ficha_completa_momento: "reservada",
+  }];
+  const e = estado(negocios, { "p-1": reservada({ activa: false, fecha_desaparicion: "2026-12-22" }) });
+  e.hoy = "2026-12-22";
+  e.datos.negocios = e.datos.negocios.map((n) => revisar(n, AJUSTES, e.hoy, e.datos.cartera));
+  const filtro = { negocio_id: "n-1", entity_id: "p-1" };
+  const antes = lineasDeHoy(e, filtro).filter((l) => SE_DAN_POR_VISTOS_AL_GUARDAR.has(l.clave));
+  assert.deepEqual(antes.map((l) => l.clave), ["cierre_por_revisar"]);
+
+  dejarComoEstan(e, antes);
+  e.datos.negocios = e.datos.negocios.map((n) => revisar(n, AJUSTES, e.hoy, e.datos.cartera));
+
+  assert.ok(!lineasDeHoy(e, filtro).some((l) => l.clave === "cierre_por_revisar"));
+  assert.ok(e.sucios.size > 0);
 });
