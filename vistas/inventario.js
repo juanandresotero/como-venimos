@@ -20,6 +20,7 @@ import {
 } from "../lib/inventario.js";
 import * as guardado from "../lib/inventario-guardado.js";
 import { armarPDF, nombreArchivo } from "../lib/inventario-pdf.js";
+import { armarWord, nombreArchivoWord, TIPO_WORD } from "../lib/inventario-word.js";
 import {
   mandarArchivo, bajarArchivo, copiarAlToque, copiarTexto,
 } from "../lib/compartir.js";
@@ -632,6 +633,7 @@ function elPie(estado) {
       <div class="botonera" style="margin-top:14px">
         <button class="boton boton-primario" id="mandar">Mandar el PDF</button>
         <button class="boton" id="bajar">Bajarlo</button>
+        <button class="boton" id="word">En Word</button>
       </div>
       <div class="botonera" style="margin-top:10px" id="caja-drive">
         <button class="boton" id="al-drive">${(abierto.link_fotos || "").trim()
@@ -804,6 +806,22 @@ function elPie(estado) {
     const { doc, hojas } = await elPDF();
     const como = await bajarArchivo(doc.aBlob(), nombreArchivo(abierto));
     aviso.textContent = (COMO_SALIO[como] || COMO_SALIO.bajado)(hojas);
+  });
+
+  /* EL WORD, PARA CUANDO SE LO PIDEN PARA EDITAR. Juan: "si me piden el inventario para
+     editar solo les puedo mandar hoy el pdf". Mismo texto que el PDF, sin fotos (van por el
+     link), y NO se sube al Drive: el que vale es el PDF.
+
+     En Android, Chrome no deja pasar un Word por la bandeja de compartir, así que ahí se baja
+     a Descargas y se manda desde WhatsApp con el clip. Se lo decimos. */
+  seccion.getElementById("word").addEventListener("click", async () => {
+    const blob = new Blob([armarWord({ ...abierto, aviso_reclamo: AVISO_RECLAMO })], { type: TIPO_WORD });
+    const como = await bajarArchivo(blob, nombreArchivoWord(abierto));
+    aviso.textContent = {
+      compartido: "Word mandado.",
+      cancelado: "No lo mandaste.",
+      bloqueado: COMO_SALIO.bloqueado(),
+    }[como] || "Word bajado: está en Descargas. Para mandarlo, en WhatsApp tocá el clip → Documento.";
   });
 
   /* SUBIR TODO AL DRIVE: arma en el Drive lo mismo que Juan arma a mano —una carpeta por

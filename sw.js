@@ -13,7 +13,7 @@
    abrir y al volver a la app, y recarga sola cuando el service worker nuevo toma el
    mando. Entre las dos, abrir y cerrar la app alcanza para actualizarse. */
 
-const CACHE = "como-venimos-v186";
+const CACHE = "como-venimos-v187";
 
 const ARMAZON = [
   "./",
@@ -44,6 +44,8 @@ const ARMAZON = [
   "./lib/drive.js",
   "./lib/google-id.js",
   "./lib/inventario-pdf.js",
+  "./lib/inventario-word.js",
+  "./lib/zip.js",
   "./lib/inventario-guardado.js",
   "./vistas/inventario.js",
   "./lib/catalogos.js",
