@@ -851,8 +851,22 @@ function elPie(estado) {
 
       /* El link queda pegado en el inventario: es el punto 6 de las cláusulas y hoy lo copia
          a mano del navegador. */
+      const linkConElQueSeArmo = abierto.link_fotos || "";
       abierto.link_fotos = salida.link;
       guardado.guardar(abierto);
+
+      /* EL PDF SE ARMA ANTES DE SABER EL LINK: la carpeta recién existe después de subir. Si
+         el link cambió —primera subida, o la carpeta se rehizo en otro Drive— el PDF que subió
+         lleva el viejo, que no abre nada (Juan, 2026-12-22, Cam. Ariel). Se arma de nuevo con
+         el link bueno y reemplaza al que subió. */
+      if (pdf && salida.link !== linkConElQueSeArmo) {
+        aviso.textContent = "Poniendo el link nuevo en el PDF...";
+        const { doc } = await elPDF();
+        await drive.subirInventario(token, abierto, [], {
+          que: "pdf",
+          pdf: { nombre: nombreArchivo(abierto), bytes: new Uint8Array(await doc.aBlob().arrayBuffer()) },
+        });
+      }
       await releerFotos(estado);
       /* SI LA CARPETA NO ESTABA SE DICE, porque explica por qué subió todo de nuevo: la
          borraste del Drive, o le cambiaste el nombre. */
