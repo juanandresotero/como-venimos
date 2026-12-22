@@ -28,7 +28,8 @@
   "2026-11-30|2c76d23c-2d94-4cd4-8120-d052679e1608|baja",
   "2026-11-30|c9f554b2-5290-4e2f-9b88-fdac4cbd67d7|baja",
   "2026-11-19|289eef8c-1a9c-4417-b483-8875104847ac|baja",
-  "2026-11-19|ef3b2daf-c46d-4f0b-901b-2686f89b915e|baja"
+  "2026-11-19|ef3b2daf-c46d-4f0b-901b-2686f89b915e|baja",
+  "2026-12-22|cab1949c-02eb-445f-989a-68c5f31523df|baja"
  ],
  "cartera": {
   "45e27b03-b19a-4654-a163-4d0bf3307fac": {
@@ -59,7 +60,8 @@
    "fecha_captacion_real": "2025-01-30",
    "fecha_captacion_estimada": false,
    "origen_captacion": "Ref. Martin",
-   "precio_negociacion": 52000
+   "precio_negociacion": 52000,
+   "desenlace_confirmado": "vendida"
   },
   "2c76d23c-2d94-4cd4-8120-d052679e1608": {
    "origen_captacion": "Redes sociales Campaña",
