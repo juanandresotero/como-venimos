@@ -159,7 +159,8 @@
   "e6af7746-675f-486a-9af9-54964e631f81": {
    "origen_captacion": "Ref. Martin",
    "fecha_captacion_real": "2026-11-20",
-   "fecha_captacion_estimada": false
+   "fecha_captacion_estimada": false,
+   "precio_negociacion": 27500
   },
   "49742a10-5af5-43a0-b654-053e6bf30988": {
    "origen_captacion": "Ref. Martin",
