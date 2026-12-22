@@ -45,7 +45,7 @@
   "titulo": "Venta casa 3 dormitorios en casavalle con cochera",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-09-16",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "289eef8c-1a9c-4417-b483-8875104847ac": {
   "activa": false,
@@ -237,7 +237,7 @@
   "titulo": "Venta apartamento 2 dormitorios en el Prado",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-10-19",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "38987f80-3eb7-4653-93df-da695a27575b": {
   "activa": false,
@@ -299,7 +299,7 @@
   "entity_id": "4198b1f0-8559-43f2-97d2-a487b9983c01",
   "estado": "publicada",
   "estado_al_desaparecer": null,
-  "fecha_captacion_estimada": true,
+  "fecha_captacion_estimada": false,
   "fecha_captacion_real": "2026-12-21",
   "fecha_desaparicion": null,
   "fecha_negociacion": null,
@@ -325,7 +325,7 @@
   "moneda_gastos": "UYU",
   "notas": "",
   "operacion": "venta",
-  "origen_captacion": null,
+  "origen_captacion": "Ref. Único",
   "posible_duplicado_de": null,
   "precio": 99000.0,
   "slug": "se-venden-2-casas-con-renta-11-anual-en-la-teja",
@@ -333,7 +333,7 @@
   "titulo": "Se venden 2 casas con renta 11% anual en La Teja",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-21",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "45e27b03-b19a-4654-a163-4d0bf3307fac": {
   "activa": true,
@@ -381,7 +381,7 @@
   "titulo": "Venta Apartamento en Malvin Norte de 2 dormitorios",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "49742a10-5af5-43a0-b654-053e6bf30988": {
   "activa": true,
@@ -429,7 +429,7 @@
   "titulo": "Alquiler 2 dormitorios apartamento punta de rieles",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-03",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "5cc5a0b6-bbe0-4e8e-b3c9-6581bc5759e6": {
   "activa": false,
@@ -573,7 +573,7 @@
   "titulo": "Venta casa de dos dormitorios en Peñarol con patio",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-12",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "90a7d087-db00-480d-a242-cb6a8aec667e": {
   "activa": true,
@@ -626,7 +626,7 @@
   "titulo": "Se vende casa 4 dormitorios con parrillero Colon",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-12",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "986825da-d525-404a-be62-faf3d53a0ad9": {
   "activa": true,
@@ -674,7 +674,7 @@
   "titulo": "venta 2 casas en mismo padron en colon",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-24",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "99be19a0-068d-4258-8719-3bac251cee0e": {
   "activa": false,
@@ -770,7 +770,7 @@
   "titulo": "Venta 3 casas en Pinar norte con cochera y piscina",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-09",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "a355f1fe-efc5-4a5a-87a5-c6d33f82bd4f": {
   "activa": false,
@@ -929,7 +929,7 @@
   "titulo": "Alquiler apartamento 1 dormitorio y patio Sayago",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-18",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "b92c08fe-fc75-4014-8708-5bbe9f3118fe": {
   "activa": false,
@@ -1025,23 +1025,23 @@
   "titulo": "Venta terreno y gran Casa 4 dorm. Barros Blancos",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-08-17",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "c9e235a6-5bb0-47a6-b9aa-62b2283bb94a": {
-  "activa": true,
+  "activa": false,
   "ambientes": 5,
   "banos": 2,
   "barrio": "Cordon",
   "desenlace_confirmado": null,
-  "desenlace_propuesto": null,
+  "desenlace_propuesto": "vendida",
   "direccion": "Minas 1600",
   "dormitorios": 2,
   "entity_id": "c9e235a6-5bb0-47a6-b9aa-62b2283bb94a",
   "estado": "reservada",
-  "estado_al_desaparecer": null,
+  "estado_al_desaparecer": "reservada",
   "fecha_captacion_estimada": true,
   "fecha_captacion_real": "2026-08-17",
-  "fecha_desaparicion": null,
+  "fecha_desaparicion": "2026-12-22",
   "fecha_negociacion": "2026-08-17",
   "fecha_reservada": "2026-12-09",
   "foto_portada": "listings/c9e235a6-5bb0-47a6-b9aa-62b2283bb94a/11701ce2-26b9-49ea-99bb-5a606104a0dd",
@@ -1124,20 +1124,20 @@
   "visto_ultima_vez": "2026-11-29"
  },
  "cab1949c-02eb-445f-989a-68c5f31523df": {
-  "activa": true,
+  "activa": false,
   "ambientes": 8,
   "banos": 1,
   "barrio": "Paso de la Arena",
   "desenlace_confirmado": null,
-  "desenlace_propuesto": null,
+  "desenlace_propuesto": "vendida",
   "direccion": "Camino Tomkinson 2200",
   "dormitorios": 3,
   "entity_id": "cab1949c-02eb-445f-989a-68c5f31523df",
   "estado": "reservada",
-  "estado_al_desaparecer": null,
+  "estado_al_desaparecer": "reservada",
   "fecha_captacion_estimada": false,
   "fecha_captacion_real": "2025-01-30",
-  "fecha_desaparicion": null,
+  "fecha_desaparicion": "2026-12-22",
   "fecha_negociacion": "2026-08-17",
   "fecha_reservada": "2026-12-09",
   "foto_portada": "listings/cab1949c-02eb-445f-989a-68c5f31523df/85f38333-999e-4f7b-a49e-7654e28d4aaf",
@@ -1222,7 +1222,7 @@
   "titulo": "Venta 2 dormitorios apartamento punta de rieles",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-03",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "d8d7855f-b0bb-4122-bc7e-74c987f50396": {
   "activa": false,
@@ -1318,7 +1318,7 @@
   "titulo": "Alquiler Local Comercial en Sayago",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-11-20",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  },
  "ef3b2daf-c46d-4f0b-901b-2686f89b915e": {
   "activa": false,
@@ -1462,6 +1462,6 @@
   "titulo": "Se vende 2 casas en mismo padrón Ciudad del Plata",
   "usar_en_proyeccion": true,
   "visto_primera_vez": "2026-12-17",
-  "visto_ultima_vez": "2026-12-21"
+  "visto_ultima_vez": "2026-12-22"
  }
 }

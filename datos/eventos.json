@@ -1042,5 +1042,37 @@
   "internal_id": "940041154-230",
   "tipo": "cambio_precio",
   "titulo": "Alquiler apartamento 1 dormitorio y patio Sayago"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "desenlace_propuesto": "vendida",
+   "estado_al_desaparecer": "reservada",
+   "moneda": "USD",
+   "precio": 165000.0
+  },
+  "direccion": "Minas 1600",
+  "entity_id": "c9e235a6-5bb0-47a6-b9aa-62b2283bb94a",
+  "fecha": "2026-12-22",
+  "id": "2026-12-22|c9e235a6-5bb0-47a6-b9aa-62b2283bb94a|baja",
+  "internal_id": "940041154-204",
+  "tipo": "baja",
+  "titulo": "Venta Apartamento 2 dormitorios Cordon con jacuzzi"
+ },
+ {
+  "atendido": false,
+  "detalle": {
+   "desenlace_propuesto": "vendida",
+   "estado_al_desaparecer": "reservada",
+   "moneda": "USD",
+   "precio": 54000.0
+  },
+  "direccion": "Camino Tomkinson 2200",
+  "entity_id": "cab1949c-02eb-445f-989a-68c5f31523df",
+  "fecha": "2026-12-22",
+  "id": "2026-12-22|cab1949c-02eb-445f-989a-68c5f31523df|baja",
+  "internal_id": "940041154-150",
+  "tipo": "baja",
+  "titulo": "Venta salón 3 dormitorios cochera paso de la arena"
  }
 ]
