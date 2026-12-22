@@ -659,18 +659,20 @@ function elDrive() {
         crear un permiso una sola vez. Son diez minutos y no se paga nada.
       </p>
       <ol class="pasos">
-        <li>Entrá a <strong>console.cloud.google.com</strong> con tu cuenta
-            <code>jaotero@remax.com.uy</code>. Si te ofrece una prueba gratis de US$ 300,
+        <li>Entrá a <strong>console.cloud.google.com</strong> con tu Gmail
+            <code>juanandresotero@gmail.com</code>, no con la de RE/MAX: el permiso viejo
+            estaba en un proyecto de RE/MAX Argentina y lo borraron (2026-12-22). Si te ofrece una prueba gratis de US$ 300,
             <strong>descartala</strong>: no hace falta.</li>
         <li>Arriba a la izquierda, donde dice el nombre del proyecto, tocá y elegí
-            <strong>Proyecto nuevo</strong>. Ponele <strong>Como venimos</strong> y creá.</li>
+            <strong>Proyecto nuevo</strong>. Ponele <strong>Como venimos</strong>, en
+            Ubicación dejá <strong>Sin organización</strong> y creá.</li>
         <li>En el buscador de arriba escribí <strong>Google Drive API</strong>, entrá y tocá
             <strong>Habilitar</strong>.</li>
         <li>En el menú de la izquierda: <strong>APIs y servicios → Pantalla de
             consentimiento</strong>. Nombre de la app: <strong>Cómo venimos</strong>. En
             correo de asistencia y de contacto poné el tuyo. En
-            <strong>Público / Audiencia</strong> elegí <strong>Interno</strong> — eso es lo
-            que evita que Google te muestre carteles de "app no verificada".</li>
+            <strong>Público / Audiencia</strong> elegí <strong>Externo</strong>. Después, en
+            <strong>Público → Usuarios de prueba</strong>, agregá tu Gmail.</li>
         <li><strong>APIs y servicios → Credenciales → Crear credenciales → ID de cliente de
             OAuth</strong>. Tipo de aplicación: <strong>Aplicación web</strong>.</li>
         <li>En <strong>Orígenes autorizados de JavaScript</strong> tocá
