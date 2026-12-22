@@ -694,6 +694,8 @@ function elDrive() {
         puesto
           ? (googleId.pareceValido(puesto) ? "Listo." : "Eso no parece un ID de cliente.")
           : ""}</p>
+      <p class="apunte" id="google-guardado" style="margin-top:6px;word-break:break-all">${
+        puesto ? `Guardado en este teléfono: ${escapar(puesto)}` : ""}</p>
       <p class="apunte" style="margin-top:12px">
         La app pide el permiso <strong>más chico que existe</strong>: sólo puede ver y tocar
         los archivos que ella misma crea. No puede ver el resto de tu Drive — ni los
@@ -709,8 +711,13 @@ function elDrive() {
 
   const campo = seccion.getElementById("google-cliente");
   const aviso = seccion.getElementById("google-aviso");
+  const cualGuardo = seccion.getElementById("google-guardado");
   campo.addEventListener("change", () => {
     const guardado = googleId.guardar(campo.value);
+    /* Se muestra entero: en el campo no entra, y un ID con una letra cambiada da
+       "invalid_client" sin decir cuál. */
+    cualGuardo.textContent =
+      guardado ? `Guardado en este teléfono: ${guardado}` : "";
     if (!guardado) { aviso.textContent = "Sin ID: los inventarios no van a subir solos."; return; }
     aviso.textContent = googleId.pareceValido(guardado)
       ? "Listo. Probalo desde Herramientas → Inventarios."
