@@ -3624,36 +3624,32 @@
   "direccion": "Ariel 5000",
   "barrio": "Sayago",
   "tipo_propiedad": "local",
-  "precio_operacion": 28500,
+  "precio_operacion": 27500,
   "moneda": "UYU",
   "tipo_cambio": 40.13,
   "origen_captacion": "Ref. Martin",
   "estado": "en_curso",
   "ficha_completa": false,
-  "puntas_confirmadas": false,
+  "puntas_confirmadas": true,
   "notas": "",
   "manual": true,
   "atajo": "alquiler",
   "nacio_solo": true,
-  "avisos": [
-   {
-    "tipo": "lo_hice_solo",
-    "detalle": "Este negocio lo abrí yo, porque la propiedad quedó reservada en RE/MAX. Revisá que esté bien."
-   },
-   {
-    "tipo": "revisar_puntas",
-    "detalle": "Está contando LAS DOS PUNTAS. Si al comprador lo trajo otro agente es una sola, y esta ganancia vale la mitad de lo que dice."
-   }
-  ],
+  "avisos": [],
   "precio_publicado": 28500,
-  "baja_sobre_publicado": 0,
+  "baja_sobre_publicado": 0.0351,
   "ficha_vigente": false,
   "regimen_comision": "ref_martin",
-  "base": 1420.383752803389,
-  "facturacion": 710.19,
-  "ganancia": 497.13,
+  "base": 1370.545726389235,
+  "facturacion": 685.27,
+  "ganancia": 479.69,
   "categoria_vigente": "RAP",
   "recalculado": true,
-  "fecha_fin_estimada": false
+  "fecha_fin_estimada": false,
+  "cliente_comprador": {
+   "nombre": "Mauri Ciavaglia Interesada Por Cam. Ariel 5000",
+   "telefono": "+59899908148"
+  },
+  "visto_bueno": true
  }
 ]
