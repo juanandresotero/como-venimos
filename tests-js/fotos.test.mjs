@@ -7,7 +7,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  medidaAchicada, comoSeLlamaLaFoto, cuantoPesan, enMegas, avisoDeFotosRotas,
+  lasQueSeMudan, medidaAchicada, comoSeLlamaLaFoto, cuantoPesan, enMegas, avisoDeFotosRotas,
   PARA_EL_PAPEL, PARA_EL_DRIVE,
 } from "../lib/fotos.js";
 
@@ -135,4 +135,21 @@ test("al Drive van sólo las fotos de los ambientes que tiene el inventario", as
   ];
   assert.deepEqual(lasDeSusAmbientes(fotos, inventario).map((f) => f.id), [1, 3]);
   assert.deepEqual(lasDeSusAmbientes(fotos, null), []);
+});
+
+/* CAMBIARLE EL NOMBRE A UN AMBIENTE SE LLEVA SUS FOTOS. Las fotos se guardan con el nombre del
+   ambiente: si el nombre cambiaba y ellas no, dejaban de verse, no salían en el PDF y no subían
+   al Drive (2026-12-23). */
+test("al renombrar un ambiente, sus fotos se van con él", () => {
+  const fotos = [{ id: "1", ambiente: "Dormitorio" }, { id: "2", ambiente: "Cocina" }];
+  const inv = { ambientes: [{ nombre: "Dormitorio principal" }, { nombre: "Cocina" }] };
+  assert.deepEqual(lasQueSeMudan(fotos, "Dormitorio", "Dormitorio principal", inv),
+    [{ id: "1", ambiente: "Dormitorio principal" }]);
+});
+
+test("si otro ambiente sigue con el nombre viejo, las fotos se quedan", () => {
+  const fotos = [{ id: "1", ambiente: "Dormitorio" }];
+  const inv = { ambientes: [{ nombre: "Dormitorio A" }, { nombre: "Dormitorio" }] };
+  assert.deepEqual(lasQueSeMudan(fotos, "Dormitorio", "Dormitorio A", inv), []);
+  assert.deepEqual(lasQueSeMudan(fotos, "Dormitorio", "Dormitorio", inv), []);
 });

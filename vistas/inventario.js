@@ -344,9 +344,15 @@ function elAmbiente(estado, ambiente) {
     estado.redibujar();
   });
 
-  seccion.getElementById(`amb-${ambiente.id}`).addEventListener("change", (e) => {
+  seccion.getElementById(`amb-${ambiente.id}`).addEventListener("change", async (e) => {
+    const antes = ambiente.nombre;
     ambiente.nombre = e.target.value;
-    guardarYRedibujar(estado);
+    guardado.guardar(abierto);
+    /* Sus fotos se van con el nombre nuevo: si no, quedan colgadas del viejo y desaparecen. */
+    for (const foto of fotos.lasQueSeMudan(lasFotos, antes, ambiente.nombre, abierto)) {
+      await fotos.guardarFoto(foto);
+    }
+    await releerFotos(estado);
   });
 
   if (plegado) return seccion;
@@ -859,9 +865,6 @@ function elPie(estado) {
         avisar: (hechas, total, que) => {
           aviso.textContent = `Subiendo... ${hechas} de ${total} (${que})`;
         },
-        /* Una foto ya subida tiene anotado su id del Drive. Sin esto, cada intento repetiría
-           las cien de la vez anterior. */
-        yaSubida: (f) => Boolean(f.subida),
         anotar: async (foto, id) => {
           await fotos.guardarFoto({ ...foto, subida: id });
         },

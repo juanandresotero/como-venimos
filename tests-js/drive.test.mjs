@@ -89,6 +89,10 @@ function driveDeMentira() {
       const padre = (consulta.match(/'([^']*)' in parents/) || [])[1] || "";
       /* Buscar un ARCHIVO (la consulta pide que NO sea carpeta) o buscar una carpeta. */
       if (consulta.includes("mimeType!=")) {
+        /* Sin nombre es "qué hay adentro de esta carpeta". */
+        if (!nombre) {
+          return ok({ files: archivos.filter((a) => a.padre === padre).map((a) => ({ id: a.id, name: a.nombre })) });
+        }
         const suyo = archivos.find((a) => a.nombre === nombre && a.padre === padre);
         return ok({ files: suyo ? [{ id: suyo.id, name: nombre }] : [] });
       }
@@ -175,12 +179,11 @@ test("lo que ya se subió no se vuelve a subir", async () => {
   try {
     const inv = { fecha: "2026-01-01", direccion: "X 1" };
     const fotos = [laFoto("Cocina", 1), laFoto("Cocina", 2), laFoto("Cocina", 3)];
-    /* Primero se sube todo, para que la carpeta EXISTA. */
-    await subirInventario("tok", inv, fotos);
-    falso.archivos.length = 0;
-    const salida = await subirInventario("tok", inv, fotos, { yaSubida: (f) => f.orden <= 2 });
+    /* Se corta a la mitad: subieron las dos primeras. */
+    await subirInventario("tok", inv, fotos.slice(0, 2));
+    const salida = await subirInventario("tok", inv, fotos);
     assert.equal(salida.subidas, 1, "sólo la que faltaba");
-    assert.equal(falso.archivos.length, 1);
+    assert.equal(falso.archivos.length, 3);
   } finally { falso.devolver(); }
 });
 
@@ -365,12 +368,30 @@ test("actualizando las fotos sube sólo la que falta, no las trescientas", async
     const inv = { fecha: "2026-09-25", direccion: "Humaitá 2750" };
     const viejas = [laFoto("Cocina", 1), laFoto("Cocina", 2), laFoto("Living", 3)];
     await subirInventario("tok", inv, viejas);
-    falso.archivos.length = 0;
 
     const salida = await subirInventario("tok", inv, [...viejas, laFoto("Living", 4)], {
-      que: "fotos", yaSubida: (f) => f.orden <= 3,
+      que: "fotos",
     });
     assert.equal(salida.subidas, 1, "sólo la nueva");
-    assert.equal(falso.archivos.length, 1);
+    assert.equal(falso.archivos.length, 4);
+  } finally { falso.devolver(); }
+});
+
+/* LO QUE MANDA ES LO QUE HAY EN EL DRIVE, NO LO QUE LA APP TIENE ANOTADO. Juan cambió de Drive
+   (del de Gmail al de RE/MAX, 2026-12-22) y las fotos que la app tenía anotadas como "subidas"
+   eran de la OTRA cuenta: en la carpeta de RE/MAX no había nada y la app no las subía
+   (Juan, 2026-12-23, "no me está subiendo al drive las fotos"). Ahora se mira la carpeta. */
+test("una foto anotada como subida pero que no está en la carpeta, se sube", async () => {
+  const falso = driveDeMentira();
+  try {
+    const inv = { fecha: "2026-12-23", direccion: "Pastor 1200" };
+    await subirInventario("tok", inv, [], { que: "pdf", pdf: { nombre: "I.pdf", bytes: new Uint8Array([1]) } });
+    const anotadas = [{ ...laFoto("Cocina", 1), subida: "id-de-otro-drive" },
+      { ...laFoto("Cocina", 2), subida: "id-de-otro-drive" }];
+    const salida = await subirInventario("tok", inv, anotadas, {
+      que: "fotos", yaSubida: (f) => Boolean(f.subida),   // lo que hacía la pantalla
+    });
+    assert.equal(salida.desdeCero, false, "la carpeta ya estaba");
+    assert.equal(salida.subidas, 2);
   } finally { falso.devolver(); }
 });
