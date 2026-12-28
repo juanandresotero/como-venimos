@@ -115,12 +115,6 @@
    "slug": "alejandro-vescia"
   },
   {
-   "id": "bf991429-37fa-4f89-a6b1-c63ab332eb63",
-   "nombre": "Alexis Labores",
-   "oficina_id": "d342d53d-cf32-4ee7-b422-d965e3c860c9",
-   "slug": "alexis-labores"
-  },
-  {
    "id": "31e03047-0b05-4510-9cdb-3d3742ff8b37",
    "nombre": "Alicia Etchegoyen",
    "oficina_id": "d342d53d-cf32-4ee7-b422-d965e3c860c9",
@@ -529,6 +523,12 @@
    "slug": "enrique-izuibejeres"
   },
   {
+   "id": "e88bf99a-f7c0-46eb-a375-3f6d6352971f",
+   "nombre": "Enrique Puppo",
+   "oficina_id": "3815a3ab-c6c8-47ae-aa15-fe403005c965",
+   "slug": "enrique-puppo"
+  },
+  {
    "id": "2f9b6c99-a88f-4ab6-ba12-c969e9b717ca",
    "nombre": "Enzo Gabriel Cerrutti Silva",
    "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
@@ -583,12 +583,6 @@
    "slug": "evelyn-sosa-rey"
   },
   {
-   "id": "ea6638b8-db9b-4f61-9fd2-72c2a1c71086",
-   "nombre": "Ezequiel Agresta",
-   "oficina_id": "898da160-d625-427f-99f8-23612b7dbe42",
-   "slug": "ezequiel-agresta"
-  },
-  {
    "id": "8180990c-544b-43c6-8187-0f2c8603c1e4",
    "nombre": "Fabian Sosa",
    "oficina_id": "a3f89fd7-599d-4883-90f6-e6b22b84c0af",
@@ -599,6 +593,12 @@
    "nombre": "Fabiana Steinberg",
    "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
    "slug": "fabiana-steinberg"
+  },
+  {
+   "id": "f69c6abc-b5b7-406b-9cec-546d8419c260",
+   "nombre": "Fabián González Cabrera",
+   "oficina_id": "dcabe4e3-7e63-4451-b26f-2a60d581a08f",
+   "slug": "fabian-gonzalez-cabrera"
   },
   {
    "id": "bef54e0e-c953-4539-a5a2-54a7ec9602a5",
@@ -683,6 +683,12 @@
    "nombre": "Gabriel Eleazar",
    "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
    "slug": "gabriel-eleazar"
+  },
+  {
+   "id": "b0a0b791-7fb8-43f1-9927-5a150575d80f",
+   "nombre": "Gabriela Anselmi",
+   "oficina_id": "dcabe4e3-7e63-4451-b26f-2a60d581a08f",
+   "slug": "gabriela-anselmi"
   },
   {
    "id": "db35d057-bc5c-4e0c-882d-2376aeaccd55",
@@ -791,12 +797,6 @@
    "nombre": "Hernán Rodríguez",
    "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
    "slug": "hernan-rodriguez"
-  },
-  {
-   "id": "78100e96-5bf5-4a3a-870e-911fb97257e8",
-   "nombre": "Hugo Súarez Russi",
-   "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
-   "slug": "hugo-suarez-russi"
   },
   {
    "id": "a2c9154d-c9e3-4337-8e54-d290bab6d918",
@@ -953,12 +953,6 @@
    "nombre": "Juan Carlos Reggiardo",
    "oficina_id": "898da160-d625-427f-99f8-23612b7dbe42",
    "slug": "juan-carlos-reggiardo"
-  },
-  {
-   "id": "5bc6d5e0-05df-4195-80f2-05f3673bf022",
-   "nombre": "Juan Chiarino",
-   "oficina_id": "c8f4c6b2-c252-4b02-b7c0-07ce3dd2471d",
-   "slug": "juan-chiarino"
   },
   {
    "id": "ed2f86c9-be94-4c6f-b955-6ddf04abf0e6",
@@ -1801,12 +1795,6 @@
    "slug": "paula-sole"
   },
   {
-   "id": "4c0ffbe0-beb1-42dd-9e80-c30f6e10cd03",
-   "nombre": "Paula Vera",
-   "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
-   "slug": "paula-vera"
-  },
-  {
    "id": "025b0e1b-290e-4e8c-9ea9-b85df26fb7eb",
    "nombre": "Paz Comas",
    "oficina_id": "b8587180-e38e-474a-b16e-1e411d1a100f",
@@ -2191,7 +2179,7 @@
    "slug": "alvaro-fernandez-del-campo"
   }
  ],
- "bajada_el": "2026-12-18",
+ "bajada_el": "2026-12-28",
  "oficinas": [
   {
    "direccion": "18 de Julio 320, Florida, Depto. De Florida, Uruguay",
