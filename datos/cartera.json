@@ -311,6 +311,11 @@
     "fecha": "2026-12-21",
     "moneda": "USD",
     "precio": 99000.0
+   },
+   {
+    "fecha": "2026-12-29",
+    "moneda": "USD",
+    "precio": 95000.0
    }
   ],
   "internal_id": "940041154-238",
@@ -327,7 +332,7 @@
   "operacion": "venta",
   "origen_captacion": "Ref. Único",
   "posible_duplicado_de": null,
-  "precio": 99000.0,
+  "precio": 95000.0,
   "slug": "se-venden-2-casas-con-renta-11-anual-en-la-teja",
   "tipo": "casa",
   "titulo": "Se venden 2 casas con renta 11% anual en La Teja",
@@ -537,7 +542,7 @@
   "direccion": "Yucutuja 1400",
   "dormitorios": 2,
   "entity_id": "83271442-05bd-4a1a-bb7e-b0026994e96f",
-  "estado": "en_negociacion",
+  "estado": "publicada",
   "estado_al_desaparecer": null,
   "fecha_captacion_estimada": true,
   "fecha_captacion_real": "2026-11-12",
