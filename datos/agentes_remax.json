@@ -313,12 +313,6 @@
    "slug": "carmenza-garzon"
   },
   {
-   "id": "c9952f49-74a6-4c4e-9351-877d9caebf44",
-   "nombre": "Carolina Andrea  Valencia Cerasa",
-   "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
-   "slug": "carolina-andrea-valencia-cerasa"
-  },
-  {
    "id": "51a4aa16-e742-41fc-a7e0-0306abadb37c",
    "nombre": "Carolina Barrios",
    "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
@@ -461,12 +455,6 @@
    "nombre": "Deborah Piven",
    "oficina_id": "c8f4c6b2-c252-4b02-b7c0-07ce3dd2471d",
    "slug": "deborah-piven"
-  },
-  {
-   "id": "cec9d366-2942-4092-8362-37df0a41be64",
-   "nombre": "Diego  Alonso",
-   "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
-   "slug": "diego-alonso"
   },
   {
    "id": "50ee320a-b019-448e-abad-c335c5d22a61",
@@ -1249,12 +1237,6 @@
    "slug": "lusiana-lopez"
   },
   {
-   "id": "d29d9569-2f1f-423e-95c7-a82845981189",
-   "nombre": "Manuel Lujan",
-   "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
-   "slug": "manuel-lujan"
-  },
-  {
    "id": "7017bbe2-9ca5-4d7a-911f-7031d0395de3",
    "nombre": "Marcel Sartorio ",
    "oficina_id": "dcabe4e3-7e63-4451-b26f-2a60d581a08f",
@@ -1843,12 +1825,6 @@
    "slug": "robert-cabrera"
   },
   {
-   "id": "875a82c7-235e-4b2c-8708-6aca950d9ffb",
-   "nombre": "Rodolfo Manuel  Yañez Iturralde",
-   "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
-   "slug": "rodolfo-manuel-yanez-iturralde"
-  },
-  {
    "id": "0772cabb-6bc3-491c-a35e-6530e1a39839",
    "nombre": "Rodrigo  Macias",
    "oficina_id": "a3f89fd7-599d-4883-90f6-e6b22b84c0af",
@@ -2143,12 +2119,6 @@
    "slug": "viviana-romanos"
   },
   {
-   "id": "f6c0e093-79ce-48f3-92ba-4fba989e8a22",
-   "nombre": "Walter  Talayer",
-   "oficina_id": "9de38e79-48b7-4b2c-94b8-7fce5b7eedbe",
-   "slug": "walter-talayer"
-  },
-  {
    "id": "286507e9-6f4e-4cab-a807-2fe5a6b27ab0",
    "nombre": "Walter Romero",
    "oficina_id": "54a7281c-ebdf-4667-90ed-235c67a12340",
@@ -2179,7 +2149,7 @@
    "slug": "alvaro-fernandez-del-campo"
   }
  ],
- "bajada_el": "2026-12-28",
+ "bajada_el": "2026-12-31",
  "oficinas": [
   {
    "direccion": "18 de Julio 320, Florida, Depto. De Florida, Uruguay",
